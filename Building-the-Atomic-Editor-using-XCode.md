@@ -17,7 +17,7 @@ Make a build directory, change directory to it, and run cmake.
 
 This will generate an XCode project which you can now open.
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/mkdir_cd_cmake_atomicgameengine.png)
+[[images/build/xcode/mkdir_cd_cmake_atomicgameengine.png]]
 
 ### Step 2: Build the XCode project
 
@@ -27,11 +27,11 @@ In Finder, navigate to your build folder and open Atomic.xcodeproj
 
 Once opened, select Build for Running from the Product menu
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/xcode_build_for_running.png)
+[[images/build/xcode/xcode_build_for_running.png]]
 
 Once built, select the Atomic Editor as the current project
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/set_atomic_editor_current_project.png)
+[[images/build/xcode/set_atomic_editor_current_project.png]]
 
 ### Step 3: Run the Editor and activate
 
@@ -40,20 +40,20 @@ Run the editor using cmd-R or selecting Run from the Product menu
 
 If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine Store](https://store.atomicgameengine.com/site)
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/product_activation.png)
+[[images/build/xcode/product_activation.png]]
 
 ### Step 4: Open the Physics Platformer example
 
 From the Welcome Screen, select **Open Project** and navigate to your clone of the Atomic Examples, choose the Physics Platformer example
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/open_physics_platformer.png)
+[[images/build/xcode/open_physics_platformer.png]]
 
 The Platformer will open in the editor
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/physicsplatformer_open.png)
+[[images/build/xcode/physicsplatformer_open.png]]
 
 ### Step 5: Press Play!
 
 You are now ready to start developing using your custom build of the Atomic Editor, press play!
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/physicsplatformer_playing.png)
+[[images/build/xcode/physicsplatformer_playing.png]]
