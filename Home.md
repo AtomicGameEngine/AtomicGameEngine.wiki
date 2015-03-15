@@ -2,3 +2,5 @@
 
 #### [[Building using Visual Studio 2013|Building-the-Atomic-Editor-using-Visual-Studio-2013]]
 #### [[Building using XCode|Building-the-Atomic-Editor-using-XCode]]
+#### [[Building using QtCreator|Building-the-Atomic-Editor-using-QtCreator]]
+
