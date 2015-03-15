@@ -11,7 +11,7 @@ Open a terminal and clone the Atomic Game Engine source and examples repositorie
 
 [[images/build/qtcreator/git_clone.png]]
 
-### Step 2: Open the Atomic Game Engine project in QtCreator
+### Step 2: Open the Atomic Game Engine project in QtCreator and Build
 
 QtCreator supports CMake files as native projects.  In QtCreator select Open Project and then navigate to the CMakeLists.txt in the root of the local Atomic Game Engine repository
 
@@ -25,27 +25,35 @@ On the Projects tab, on Build Steps, add -j8 to the make arguments to enable usi
 
 [[images/build/qtcreator/qtcreator_enable_cores.png]]
 
+From the Build menu, select Build All
+
+[[images/build/qtcreator/qtcreator_buildall.png]]
+
+On the Project tabs, select Run and then ensure that the AtomicEditor is set as the Run configuration
+
+[[images/build/qtcreator/qtcreator_set_atomiceditor_run.png]]
+
 ### Step 3: Run the Editor and activate
 
-Run the editor using cmd-R or selecting Run from the Product menu
-[[images/build/xcode/run_editor.png]]
+Run the editor using cmd-R or selecting Run from the Build menu
+[[images/build/qtcreator/qtcreator_run.png]]
 
 If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine Store](https://store.atomicgameengine.com/site)
 
-[[images/build/xcode/product_activation.png]]
+[[images/build/qtcreator/product_activation.png]]
 
 ### Step 4: Open the Physics Platformer example
 
 From the Welcome Screen, select **Open Project** and navigate to your clone of the Atomic Examples, choose the Physics Platformer example
 
-[[images/build/xcode/open_physics_platformer.png]]
+[[images/build/qtcreator/open_physics_platformer.png]]
 
 The Platformer will open in the editor
 
-[[images/build/xcode/physicsplatformer_open.png]]
+[[images/build/qtcreator/physicsplatformer_open.png]]
 
 ### Step 5: Press Play!
 
 You are now ready to start developing using your custom build of the Atomic Editor, press play!
 
-[[images/build/xcode/physicsplatformer_playing.png]]
+[[images/build/qtcreator/physicsplatformer_playing.png]]
