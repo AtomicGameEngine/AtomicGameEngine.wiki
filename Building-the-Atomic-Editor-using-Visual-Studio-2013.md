@@ -13,7 +13,7 @@ Make a build directory, change directory to it, and run cmake.
 
     mkdir AtomicGameEngine-build
     cd AtomicGameEngine-build
-    cmake ../AtomicGameEngine -G "Xcode"
+    cmake ../AtomicGameEngine -G "Visual Studio 12 2013 Win64"
 
 This will generate an the Visual Studio solution which you can now open.
 
