@@ -23,7 +23,7 @@ This will generate an XCode project which you can now open.
 
 In Finder, navigate to your build folder and open Atomic.xcodeproj
 
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/open_xcode_project.png)
+[[images/build/xcode/open_xcode_project.png]]
 
 Once opened, select Build for Running from the Product menu
 
@@ -36,7 +36,7 @@ Once built, select the Atomic Editor as the current project
 ### Step 3: Run the Editor and activate
 
 Run the editor using cmd-R or selecting Run from the Product menu
-![](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/build/xcode/run_editor.png)
+[[images/build/xcode/run_editor.png]]
 
 If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine Store](https://store.atomicgameengine.com/site)
 
