@@ -13,7 +13,7 @@ Make a build directory, change directory to it, and run cmake.
 
     mkdir AtomicGameEngine-build
     cd AtomicGameEngine-build
-    cmake ../AtomicGameEngine -G "Visual Studio 12 2013 Win64"
+    cmake ../AtomicGameEngine -G "Visual Studio 12 2013 Win64" -DATOMIC_BUILD_2D=0
 
 This will generate an the Visual Studio solution which you can now open.
 
