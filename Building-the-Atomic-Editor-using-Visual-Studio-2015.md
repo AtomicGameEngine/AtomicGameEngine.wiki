@@ -1,6 +1,6 @@
 ### Prerequisites 
 
-The Atomic Editor is very easy to build and requires minimal setup.  You'll need Visual Studio 2013 from Microsoft and CMake: [http://www.cmake.org/download](http://www.cmake.org/download)
+The Atomic Editor is very easy to build and requires minimal setup.  You'll need Visual Studio 2015 from Microsoft and CMake: [http://www.cmake.org/download](http://www.cmake.org/download)
 
 ### Step 1: Clone and generate the Visual Studio solution
 
