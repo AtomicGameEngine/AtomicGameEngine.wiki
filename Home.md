@@ -2,10 +2,6 @@
 
 Welcome to the Atomic Game Engine Wiki!
 
-1. [Documentation, Videos & Examples](#Header1)
-2. [Building the Atomic Editor from Source](#Header2)
-3. [Android Deployment](#Header3)
-
 ---
 
 #### Documentation, Videos & Examples
