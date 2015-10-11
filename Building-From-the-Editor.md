@@ -6,7 +6,7 @@ Once the [setup steps](Android-Deployment-Setup) are completed, the project is r
 
 #### 1. Name the Application
 
-* **Shift + Ctrl (Cmd ) + B** – Opens the Build Settings dialog. Click the Android icon and then select Set Current Platform.
+* _Shift + Ctrl (Cmd ) + B_ – Opens the Build Settings dialog. Click the Android icon and select _Set Current Platform_.
 * Assign App Name, App Package (_a unique name using app store naming guidelines_), Company Name, and Product Name.
 
 #### 2. Add the Paths to the Build Settings
@@ -14,12 +14,12 @@ Once the [setup steps](Android-Deployment-Setup) are completed, the project is r
 * Assign the Android SDK Path. Once this is selected the API Level should update automatically.
 * Assign the Ant Path
 * Assign the JDK Root (_windows only_)
-* Click Ok to save the changes.
+* Click _Ok_ to save the changes.
 
 #### 3. Build the Project
 
-* **Ctrl (Cmd) + B** – Opens the Build window
+* _Ctrl (Cmd) + B_ – Opens the Build window
 * Choose a folder to save the deployment. The Android-Build folder will be generated here, this folder  contains the application's libraries and serialized assets.
-* Click Build  
+* Click _Build_  
 
 The application will launch on device once the build is complete.
