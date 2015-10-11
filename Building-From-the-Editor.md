@@ -16,7 +16,7 @@ Assign App Name, App Package (_a unique name using app store naming guidelines_)
 
 #### Step 2: Add the Paths to the Build Settings
 
-* Assign the Android SDK Path. Once this is selected the API Level should update automatically.
+* Assign the Android SDK Path. Once this is selected the API Level should update automatically, if not, click _Refresh_.
 * Assign the Ant Path (_this is the folder that contains ant.bat_)
 * Assign the JDK Root (_windows only_)
 
