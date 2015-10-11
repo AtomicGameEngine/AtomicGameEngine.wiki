@@ -25,4 +25,4 @@ _On Mac_: No additional drivers should be required.
 
 ---
 
-Next Up: [Building From the Editor](Building_From_the_Editor)
+Next Up: [Building From the Editor](Building-From-the-Editor)
