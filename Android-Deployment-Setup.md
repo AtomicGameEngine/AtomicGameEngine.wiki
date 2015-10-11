@@ -15,7 +15,7 @@ Download and install the latest Java JDK from Oracle: <http://www.oracle.com/tec
 
 #### 3. Download Apache Ant
 
-* Download Apache Ant: <http://ant.apache.org/bindownload.cgi>
+Download Apache Ant: <http://ant.apache.org/bindownload.cgi>
 
 #### 4. Install Device Drivers
 
