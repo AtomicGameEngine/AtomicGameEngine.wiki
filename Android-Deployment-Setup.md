@@ -4,7 +4,7 @@ The following steps describe how to setup the development environment for Androi
 
 ---
 
-#### 1. Install Java JDK (_windows only_)
+#### 1. Install Java JDK
 
 Download and install the latest Java JDK from Oracle: [[http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
  
