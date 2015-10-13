@@ -8,7 +8,7 @@ The following steps describe how to setup the development environment for Androi
 
 Download and install the latest Java JDK from Oracle: [[http://www.oracle.com/technetwork/java/javase/downloads/index.html]]
 
-To check if the JDK is already installed, open a terminal and type `javac -version`
+_To check if the JDK is already installed, open a terminal and type `javac -version`_
  
 #### 2. Install Android SDK
 
