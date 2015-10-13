@@ -1,4 +1,4 @@
-Building From Source
+**Building From Source**
 
 * [Quick and Easy Method](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-from-Source)
 * [Building using Visual Studio 2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015)
