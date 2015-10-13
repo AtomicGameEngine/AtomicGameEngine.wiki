@@ -19,7 +19,7 @@ Download Apache Ant: <http://ant.apache.org/bindownload.cgi>
 
 #### 4. Install Device Drivers
 
-Connect your Android device to your computer via USB.
+Connect the Android device via USB.
 
 _On Windows_: If the device is not recognized automatically, visit the manufacturer's website and download/install the latest drivers.
 
