@@ -1,3 +1,5 @@
+**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**
+
 **Building From Source**
 
 * [Quick and Easy Method](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-from-Source)
