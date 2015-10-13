@@ -37,3 +37,7 @@ Choose a folder to save the deployment. The Android-Build folder will be generat
 Click _Build_  
 
 The application will launch on device once the build is complete.
+
+---
+
+[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)
