@@ -5,7 +5,7 @@
 * [Quick and Easy Method](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-from-Source)
 * [Building using Visual Studio 2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015)
 * [Building using XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode)
-* [Building using Qt Creator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator)
+* [Building using QtCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator)
 
 **Android Deployment**
 
