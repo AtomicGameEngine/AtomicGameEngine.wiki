@@ -3,15 +3,15 @@
 #### Windows
 
 1. Install VS2015 and cmake, making sure cmake is on your path
-2. Clone the repo, open a shell, and from the root run: BuildAtomic.bat
-3. The latest AtomicEditor.exe will be build to Artifacts/Windows_Package
+2. Clone the repo, double click or run **Build_AtomicEditor.bat** in the root folder
+3. The latest AtomicEditor.exe will be built in the Artifacts/AtomicEditor
 4. Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
 
 #### Mac
 
 1. Install XCode and cmake, making sure cmake is on your path
-2. Clone the repo, open a shell, and from the root run: ./BuildAtomic.sh
-3. The latest AtomicEditor.app will be build to Artifacts/MacOSX_Package
+2. Clone the repo, open a shell, and from the root run: ./Build_AtomicEditor.sh
+3. The latest AtomicEditor.app will be built in Artifacts/AtomicEditor
 4. Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
 
 ### Building with an IDE
@@ -23,4 +23,3 @@
 
 
 **Please note:** Building from source code is intended for licensees who need to customize the C++ runtime and editor.  For most users, we recommend the **supported binary releases** available for [DOWNLOAD](http://atomicgameengine.com/download) on the Atomic Game Engine website.
-
