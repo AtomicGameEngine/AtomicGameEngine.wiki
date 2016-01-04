@@ -14,6 +14,16 @@
 3. The latest AtomicEditor.app will be built in Artifacts/AtomicEditor
 4. Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
 
+#### Linux (Ubuntu 14.04 LTS 64 bit)
+
+1.  Install prerequisite packages: 
+    
+    sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
+2. Clone the repo, open a shell, and from the root run: ./Build_AtomicEditor.sh
+3. The AtomicEditor binary will be built in Artifacts/AtomicEditor
+4. Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
+
+
 ### Building with an IDE
 
 #### [[Building using Visual Studio 2015|Building-the-Atomic-Editor-using-Visual-Studio-2015]]
