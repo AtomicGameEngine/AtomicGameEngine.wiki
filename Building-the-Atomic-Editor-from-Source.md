@@ -17,10 +17,10 @@
 #### Linux 
 
 1.  Install prerequisite packages: 
-    Ubuntu 14.04 LTS 64 bit:
-    sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
+    Ubuntu 14.04 LTS 64 bit:  
+    sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev  
     Fedora/CentOS 7.2 64 bit:
-    sudo yum install gcc gcc-c++ libgcc cmake ccache nodejs gtk3-devel alsa-lib-devel libXrandr-devel mesa-libGL-devel mesa-libGLU-devel
+    sudo yum install gcc gcc-c++ libgcc cmake ccache nodejs gtk3-devel alsa-lib-devel libXrandr-devel mesa-libGL-devel mesa-libGLU-devel  
 2. Clone the repo, open a shell, and from the root run: ./Build_AtomicEditor.sh
 3. The AtomicEditor binary will be built in Artifacts/AtomicEditor
 4. Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
