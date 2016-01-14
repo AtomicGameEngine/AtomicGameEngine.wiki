@@ -16,7 +16,7 @@
 
 #### Linux 
 
-1.  Install prerequisite packages: 
+1.  Install prerequisite packages:  
     Ubuntu 14.04 LTS 64 bit:  
     sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev  
     Fedora/CentOS 7.2 64 bit:  
