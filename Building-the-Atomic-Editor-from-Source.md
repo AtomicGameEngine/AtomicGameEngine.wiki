@@ -24,7 +24,7 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 
 #### Linux 
 1)  Install prerequisite packages:  
-**Ubuntu 14.04 LTS 64 bit:**  
+**Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.* 64 bit:**  
 ```
 sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
 ```  
