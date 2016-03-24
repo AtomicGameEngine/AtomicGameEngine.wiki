@@ -7,7 +7,7 @@ Welcome to the Atomic Game Engine Wiki!
 #### Documentation, Videos & Examples
 
 * [API docs](http://docs.atomicgameengine.com/api/Atomic.html)
-* [Atomic Videos](http://atomicgameengine.com/videos/)
+* [Getting Started](http://atomicgameengine.com/learn/)
 * [JavaScript Examples](https://github.com/AtomicGameEngine/AtomicExamples)  
 
 ---
