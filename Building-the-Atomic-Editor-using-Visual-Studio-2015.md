@@ -17,5 +17,3 @@ After a few minutes, this will generate an the Visual Studio solution in a folde
 Open the Atomic.sln solution file, set the AtomicEditor project as the startup project, compile and run
 
 [[images/build/vs2015/vs2015.png]] 
-
-If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine WebSite](https://store.atomicgameengine.com/site)
