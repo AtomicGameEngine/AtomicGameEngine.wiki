@@ -33,14 +33,10 @@ Once built, select the Atomic Editor as the current project
 
 [[images/build/xcode/set_atomic_editor_current_project.png]]
 
-### Step 3: Run the Editor and activate
+### Step 3: Run the Editor
 
 Run the editor using cmd-R or selecting Run from the Product menu
 [[images/build/xcode/run_editor.png]]
-
-If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine Store](https://store.atomicgameengine.com/site)
-
-[[images/build/xcode/product_activation.png]]
 
 ### Step 4: Open the Physics Platformer example
 
