@@ -1,1 +1,1 @@
-[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki) | Copyright (c) 2014 - 2015 THUNDERBEAST GAMES LLC
+[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki) | Copyright (c) 2014 - 2016 THUNDERBEAST GAMES LLC
