@@ -38,10 +38,6 @@ On the Project tabs, select Run and then ensure that the AtomicEditor is set as 
 Run the editor using cmd-R or selecting Run from the Build menu
 [[images/build/qtcreator/qtcreator_run.png]]
 
-If you have not activated, you will need to activate using your product key.  You can get a free product key from the [Atomic Game Engine Store](https://store.atomicgameengine.com/site)
-
-[[images/build/qtcreator/product_activation.png]]
-
 ### Step 4: Open the Physics Platformer example
 
 From the Welcome Screen, select **Open Project** and navigate to your clone of the Atomic Examples, choose the Physics Platformer example
