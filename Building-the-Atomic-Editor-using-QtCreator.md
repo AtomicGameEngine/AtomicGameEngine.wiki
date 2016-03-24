@@ -33,7 +33,7 @@ On the Project tabs, select Run and then ensure that the AtomicEditor is set as 
 
 [[images/build/qtcreator/qtcreator_set_atomiceditor_run.png]]
 
-### Step 3: Run the Editor and activate
+### Step 3: Run the Editor
 
 Run the editor using cmd-R or selecting Run from the Build menu
 [[images/build/qtcreator/qtcreator_run.png]]
