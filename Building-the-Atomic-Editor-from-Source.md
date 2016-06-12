@@ -37,7 +37,7 @@ sudo yum install gcc gcc-c++ libgcc cmake ccache nodejs gtk3-devel alsa-lib-deve
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
-3) Open a shell and from the root repo folder, run: ./Build_AtomicEditor.sh  
+3) Open a shell and from the root repo folder, run: sh Build_AtomicEditor.sh  
 4) The AtomicEditor binary will be built in Artifacts/AtomicEditor  
 5) Clone the AtomicExamples repo for some example projects: https://github.com/AtomicGameEngine/AtomicExamples
 
