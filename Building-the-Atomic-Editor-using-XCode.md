@@ -6,7 +6,7 @@ The Atomic Editor is very easy to build and requires minimal setup.  You'll need
 
 Open a terminal and clone the Atomic Game Engine source and examples repositories.
 
-    git clone https://github.com/AtomicGameEngine/AtomicGameEngine
+    git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
     git clone https://github.com/AtomicGameEngine/AtomicExamples
 
 Make a build directory, change directory to it, and run cmake.
