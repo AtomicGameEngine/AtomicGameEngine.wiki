@@ -4,7 +4,7 @@ The Atomic Editor is very easy to build and requires minimal setup.  You'll need
 
 ### Step 1: Clone and generate the Visual Studio solution
 
-    git clone https://github.com/AtomicGameEngine/AtomicGameEngine
+    git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
     cd AtomicGameEngine
     CMake_VS2015.bat
 
