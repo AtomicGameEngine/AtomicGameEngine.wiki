@@ -44,8 +44,6 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 
 ### Building with an IDE
 
-#### [[Building using Visual Studio 2015|Building-the-Atomic-Editor-using-Visual-Studio-2015]]
-#### [[Building using XCode|Building-the-Atomic-Editor-using-XCode]]
-#### [[Building using QtCreator|Building-the-Atomic-Editor-using-QtCreator]]
+Please see [https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug](https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug)
 
-**Please note:** Building from source code is intended for licensees who need to customize the C++ runtime and editor.  For most users, we recommend the **supported binary releases** available for [DOWNLOAD](http://atomicgameengine.com/download) on the Atomic Game Engine website.
+**Please note:** Building from source code is intended for users who need to customize the C++ runtime and editor.  For most users, we recommend the **binary releases** available for [DOWNLOAD](http://atomicgameengine.com/download) on the Atomic Game Engine website.
