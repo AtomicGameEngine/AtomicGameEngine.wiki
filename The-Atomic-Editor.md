@@ -55,7 +55,7 @@ The hierarchy is also the place where you configure parents.<br/><br/><br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=322&tok=098341&media=wiki:3dview.png">**3D view**<br/>
 When you open a scene in the Project section (scenes are usually stored within the Scenes folder, and has the .scene extension), it will be shown in the 3D view.
 
-You can fly around the 3D view by holding down the right mouse button and tapping W A S D on the keyboard (usual first person controls).
+You can fly around the 3D view by holding down the right mouse button and tapping `W A S D` on the keyboard (usual first person controls).
 
 Select a node by left clicking it. The 3D gizmo will appear, and you can use it to manipulate the nodes position, rotation and scaling values.<br/><br/><br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=279&tok=440708&media=wiki:atomiceditor_inspector.png">**Inspector**<br/>
