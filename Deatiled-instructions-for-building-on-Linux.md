@@ -10,7 +10,7 @@ The Atomic Game Engine can also be installed on Linux. For JavaScript and TypeSc
 
     # sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
     
-    # echo "deb http://download.mono-project.com/repo/debian wheezy main" |    sudo tee /etc/apt/sources.list.d/mono-xamarin.list
+    # echo "deb http://download.mono-project.com/repo/debian wheezy main" | sudo tee /etc/apt/sources.list.d/mono-xamarin.list
     
     # sudo apt-get update 
 
@@ -54,7 +54,7 @@ You can add flags to this command according to your needs:
 | `--nonet`          | Build without AtomicNET C# scripting support            |
 | `--with-docs`      | Build and install API documents into the editor         |
 | `--with-examples`  | Install examples into the editor                        |
-> The `--nonet` flag will automatically be applied, if MonoDevelop isn't installed by this point
+> The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
 
 For example, if you want to build the engine with examples (which is recommended for newbeginners!), use:
 
