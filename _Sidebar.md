@@ -2,7 +2,7 @@
 
 **Getting Started with Atomic**<br/>
 For the newbeginner
-* Link coming soon
+* [The Atomic Editor](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-Atomic-Editor)
 * More links coming soon
 
 **Building From Source**
