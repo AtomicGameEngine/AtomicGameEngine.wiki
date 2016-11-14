@@ -24,7 +24,9 @@ Project types include:
 <br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=355&h=303&tok=c6246d&media=wiki:newprojectoptions.png" width="300">
 As soon as you choose a project type, you will be prompted with a new window. Here, you can set a project name, your App ID (if you have one), choose what platforms you need to build for, what project directory you want to work in, and what scripting language you mainly want to use.<br/><br/>
+
 Choosing a project language doesn't mean that you can't use other languages in your project. For example, you can create a C# project and use .NET features while also implementing JavaScript in other aspects of your project.
+
 ---
 
 ### Opening a project
