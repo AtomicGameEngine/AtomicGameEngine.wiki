@@ -21,7 +21,7 @@ Project types include:
 &nbsp;• 2D    | Configures a standard 2D project for you.<br/>
 &nbsp;• 3D    | Configures a standard 3D project for you.<br/>
 &nbsp;• Empty | Creates an empty project for you to configure yourself.<br/>
-<br/><br/><br/><br/>
+<br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=355&h=303&tok=c6246d&media=wiki:newprojectoptions.png" width="300">
 As soon as you choose a project type, you will be prompted with a new window. Here, you can set a project name, your App ID (if you have one), choose what platforms you need to build for, what project directory you want to work in, and what scripting language you mainly want to use.<br/><br/>
 Choosing a project language doesn't mean that you can't use other languages in your project. For example, you can create a C# project and use .NET features while also implementing JavaScript in other aspects of your project.
@@ -38,13 +38,12 @@ There are *four* main sections here:<br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=228&h=331&tok=6d50bd&media=wiki:projectsection.png">**Project section**<br>
 The project section displays the project root folder and all of its contents. This is where you navigate all your files and folders.
 
-By clicking the `Create` button, you get the option to create several kinds of items for your project:<br/><br/>
+By clicking the `Create` button, you get the option to create several kinds of items for your project:<br/>
 • A folder<br/>
 • Component<br/>
 • Script<br/>
 • Material<br/>
 • Scene<br/>
-<br/>
 You can also search all your resources by using the search bar on the right.
 <br/><br/><br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=232&h=253&tok=d828c6&media=wiki:hierarchy.png">**Hierarchy**<br>
