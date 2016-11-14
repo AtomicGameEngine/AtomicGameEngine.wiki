@@ -49,7 +49,7 @@ The hierarchy is where all the nodes in your scene are displayed. In the picture
 
 By clicking the Create button (and a scene is loaded), you will get the option to create a new empty node or a light.<br/>
 
-The hierarchy is also the place where you configure parents.<br/>
+The hierarchy is also the place where you configure parents.<br/><br/><br/>
 <img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=322&tok=098341&media=wiki:3dview.png">**3D view**<br>
 When you open a scene in the Project section (scenes are usually stored within the Scenes folder, and has the .scene extension), it will be shown in the 3D view.
 
