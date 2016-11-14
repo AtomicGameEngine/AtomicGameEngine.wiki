@@ -49,11 +49,17 @@ The hierarchy is where all the nodes in your scene are displayed. In the picture
 
 By clicking the Create button (and a scene is loaded), you will get the option to create a new empty node or a light.<br/>
 
-The hierarchy is also the place where you configure parents.<br/><br/><br/>
-<img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=322&tok=098341&media=wiki:3dview.png">**3D view**<br>
+The hierarchy is also the place where you configure parents.<br/><br/><br/><br/>
+<img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=322&tok=098341&media=wiki:3dview.png">**3D view**<br/>
 When you open a scene in the Project section (scenes are usually stored within the Scenes folder, and has the .scene extension), it will be shown in the 3D view.
 
 You can fly around the 3D view by holding down the right mouse button and tapping W A S D on the keyboard (usual first person controls).
 
-Select a node by left clicking it. The 3D gizmo will appear, and you can use it to manipulate the nodes position, rotation and scaling values. Read more about that here 
+Select a node by left clicking it. The 3D gizmo will appear, and you can use it to manipulate the nodes position, rotation and scaling values.<br/><br/><br/><br/>
+<img align="left" src="https://atomicwiki.us/lib/exe/fetch.php?w=300&h=279&tok=440708&media=wiki:atomiceditor_inspector.png">**Inspector**<br/>
+The inspector shows all the components that the selected node contains. You can read much more about components here [COMING SOON].
+
+In the inspector, the most important values of the attached components are displayed and can be modified.
+
+Usually, when working with components, you do so with scripting.
 
