@@ -1,7 +1,7 @@
 **[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**
 
 **Building From Source**
-* [Detailed instructions for building on Linux](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Deatiled-instructions-for-building-on-Linux)
+* [Detailed instructions for building on Linux](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux)
 * [Quick and Easy Method](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-from-Source)
 * [Building using Visual Studio 2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015)
 * [Building using XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode)
