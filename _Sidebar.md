@@ -1,5 +1,10 @@
 **[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**
 
+**Getting Started with Atomic**<br/>
+For the newbeginner
+* Link coming soon
+* More links coming soon
+
 **Building From Source**
 * [Detailed instructions for building on Linux](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux)
 * [Quick and Easy Way](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way)
