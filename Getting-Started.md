@@ -10,4 +10,5 @@ We have put together a list of all the pages on this wiki that is geared towards
 Title             | Description                       |
 ------------------| --------------------------------- |
 [The Atomic Editor] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-Atomic-Editor) | An overview of the Atomic Editor. |
-[More coming soon] (LINK) | DESCRIPTION |
+[Project Structure] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Project-Structure) | We take a look at how a project is structured and what every folder contains. |
+[MORE COMING SOON] (LINK) | Description |
