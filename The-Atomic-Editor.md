@@ -22,7 +22,7 @@ Project types include:
 &nbsp;• 3D    | Configures a standard 3D project for you.<br/>
 &nbsp;• Empty | Creates an empty project for you to configure yourself.<br/>
 <br/><br/>
-<img align="left" src="https://s14.postimg.org/b8rynlo75/new_Projec2.png" width="300">
+<img align="left" src="https://s14.postimg.org/b8rynlo75/new_Projec2.png" width="311">
 As soon as you choose a project type, you will be prompted with a new window. Here, you can set a project name, your App ID (if you have one), choose what platforms you need to build for, what project directory you want to work in, and what scripting language you mainly want to use.<br/>
 
 Choosing a project language doesn't mean that you can't use other languages in your project. For example, you can create a C# project and use .NET features while also implementing JavaScript in other aspects of your project.
@@ -57,10 +57,10 @@ The hierarchy is also the place where you configure parents.<br/><br/><br/>
  
  You can fly around the 3D view by holding down the right mouse button and tapping `W A S D` on the keyboard (usual first person controls).
  
- Select a node by left clicking it. The 3D gizmo will appear, and you can use it to manipulate the nodes position, rotation and scaling values.<br/><br/><br/>
+ Select a node by left clicking it. The [3D gizmo](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-3D-Gizmo) will appear, and you can use it to manipulate the nodes position, rotation and scaling values.<br/><br/><br/>
 
 <img align="left" src="https://s21.postimg.org/75i1sp2tz/inspector.png">**Inspector**<br/>
-The inspector shows all the components that the selected node contains. You can read much more about components here [COMING SOON].
+The inspector shows all the components that the selected node contains. You can read much more about components [here](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/components## ).
 
 In the inspector, the most important values of the attached components are displayed and can be modified.
 
