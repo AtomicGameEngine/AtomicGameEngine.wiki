@@ -20,12 +20,14 @@ From within the inspector, you can click on `Create Component` to add a componen
 **With scripting**</br>
 
 JavaScript:</br>
-
-`node.createComponent("Insert component here");`
+```
+node.createComponent("Insert component here");
+```
 
 C#:</br>
-
-`Node.CreateComponent<Insert component here>();`
+```
+Node.CreateComponent<Insert component here>();
+```
 
 ---
 
