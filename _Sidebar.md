@@ -22,4 +22,4 @@ Here's a list of pages that is geared towards the newbeginner.
 <a href="https://www.facebook.com/groups/AtomicGameEngine"><img src="http://image.flaticon.com/icons/svg/187/187189.svg" height="20" hspace="5" align="center"></a>
 <a href="https://qa.atomicgameengine.com"><img src="http://image.flaticon.com/icons/svg/263/263236.svg" height="28" vspace="0" hspace="5" align="center"></a>
 </div>
-</br>
+</br></br>
