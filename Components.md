@@ -19,7 +19,8 @@ From within the inspector, you can click on `Create Component` to add a componen
 
 **With scripting**</br>
 
-JavaScript:
+JavaScript:</br>
+
 `node.createComponent("Insert component here");`
 
 C#:
