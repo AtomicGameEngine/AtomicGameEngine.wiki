@@ -20,8 +20,8 @@ Remember, when you have issues or questions, please use the [Q&A site](https://q
 
 #### Building the Atomic Editor from Source 
 <img align="left" src="http://www.clker.com/cliparts/G/i/c/J/u/v/poopywoop-th.png" height="75" hspace="13" vspace="25">
-* [[Detailed instructions for Building on Linux (with C#)|Detailed-instructions-for-building-on-Linux]]
 * [[The Quick and Easy Way|https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way]]
+* [[Detailed instructions for Building on Linux (with C#)|Detailed-instructions-for-building-on-Linux]]
 * [[Building using Visual Studio 2015|Building-the-Atomic-Editor-using-Visual-Studio-2015]]
 * [[Building using XCode|Building-the-Atomic-Editor-using-XCode]]
 * [[Building using QtCreator|Building-the-Atomic-Editor-using-QtCreator]]  
