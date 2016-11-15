@@ -1,9 +1,7 @@
-**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**
+<img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2">**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**
 
-**Getting Started with Atomic**<br/>
-For the newbeginner
-* [The Atomic Editor](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-Atomic-Editor)
-* More links coming soon
+[**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
+Here's a list of pages that is geared towards the newbeginner.
 
 **Building From Source**
 * [Detailed instructions for building on Linux](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux)
