@@ -5,6 +5,9 @@ Welcome to the Wiki! <br/>
 This is the place to find documentation, tutorials and instructions on different things regarding the Atomic Game Engine. <br/> 
 Use the sidebars to your right and the search function to navigate around the wiki.
 
+Remember, when you have issues or questions, please use the [Q&A site](https://qa.atomicgameengine.com).
+
+
 ---
 
 #### Documentation, Videos & Examples
