@@ -23,7 +23,8 @@ JavaScript:</br>
 
 `node.createComponent("Insert component here");`
 
-C#:
+C#:</br>
+
 `Node.CreateComponent<Insert component here>();`
 
 ---
