@@ -11,5 +11,5 @@ Title             | Description                       |
 ------------------| --------------------------------- |
 [The Atomic Editor] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-Atomic-Editor) | An overview of the Atomic Editor |
 [Project Structure] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Project-Structure) | We take a look at how a project is structured and what every folder contains |
-[Node] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Node) | Explains what nodes are  |
-[Component] (component) | Explains what components are, how to add & modify them |
+[Nodes] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Node) | Explains what nodes are  |
+[Components] (components) | Explains what components are, how to add & modify them |
