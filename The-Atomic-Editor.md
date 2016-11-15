@@ -52,7 +52,7 @@ The hierarchy is where all the nodes in your scene are displayed. In the picture
 By clicking the Create button (and a scene is loaded), you will get the option to create a new empty node or a light.<br/>
 
 The hierarchy is also the place where you configure parents.<br/><br/><br/><br/>
-<img align="left" src="https://s21.postimg.org/yfaikpgzr/3dview.png">**3D view**<br/>
+<img align="left" src="https://s21.postimg.org/yfaikpgzr/3dview.png" width="310>**3D view**<br/>
 When you open a scene in the Project section (scenes are usually stored within the Scenes folder, and has the .scene extension), it will be shown in the 3D view.
 
 You can fly around the 3D view by holding down the right mouse button and tapping `W A S D` on the keyboard (usual first person controls).
