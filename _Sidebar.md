@@ -1,5 +1,4 @@
-<img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**</u><br/><br/>
----
+<img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**</u
 
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
 Here's a list of pages that is geared towards the newbeginner.
