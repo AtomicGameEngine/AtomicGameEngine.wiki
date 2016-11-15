@@ -1,4 +1,4 @@
-![](https://s21.postimg.org/80je3ivon/build_Atomic_quickandeasy.png)
+![](https://s15.postimg.org/4y5q81bqz/quickandeasywayheader.png)
 
 ### Quick and Easy Way:
 
