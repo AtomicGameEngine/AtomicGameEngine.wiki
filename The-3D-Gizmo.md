@@ -14,7 +14,7 @@ Used to move the selected object.
 Used to scale the selected object.
 
 <img src="https://s16.postimg.org/nhm1cxked/rotate_Gizmo.png" align="left" height="46">
-2) **The rotate gizmo**<br/>
+3) **The rotate gizmo**<br/>
 Used to rotate the selected object.
 
 </br>
