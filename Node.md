@@ -18,7 +18,11 @@ In the Hierarchy, click on the “Create” button and click “Node”. An empt
 
 **With scripting**<br/>
 JavaScript:<br/>
-`var newNode = Atomic.game.scene.createChild("nodeName");`
+```
+var newNode = Atomic.game.scene.createChild("nodeName");
+```
 
 C#:<br/>
-`var newNode = Scene.CreateChild("nodeName");`
+```
+var newNode = Scene.CreateChild("nodeName");
+```
