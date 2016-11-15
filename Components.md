@@ -10,7 +10,7 @@ Noticeable Components used often are Node, StaticModel and JS/CSComponent.
 
 ### Creating new components
 <img src="https://atomicwiki.us/lib/exe/fetch.php?w=318&h=532&tok=0c2271&media=wiki:components.png" align="right"/>
-<img src="https://atomicwiki.us/lib/exe/fetch.php?w=142&h=294&tok=474743&media=https%3A%2F%2Fs13.postimg.org%2Fwf1pdce9j%2Fcreate_Component.png" align="left"/>
+<img src="https://atomicwiki.us/lib/exe/fetch.php?w=142&h=294&tok=474743&media=https%3A%2F%2Fs13.postimg.org%2Fwf1pdce9j%2Fcreate_Component.png" align="left" vspace="11"/>
 **In the [Atomic Editor](the atomic editor)**</br>
 
 Components are exposed to the Atomic Editor within the inspector (see picture on the right). The inspector contains all of the components currently attached to the selected Node.
