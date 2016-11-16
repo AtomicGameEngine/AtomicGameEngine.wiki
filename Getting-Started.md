@@ -13,4 +13,5 @@ Title             | Description                       |
 [Project Structure] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Project-Structure) | We take a look at how a project is structured and what every folder contains |
 [Nodes] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Node) | Explains what nodes are  |
 [Components] (components) | Explains what components are, how to add & modify them |
-[The 3D Gizmo] (The-3D-Gizmo) | Describes the three gizmos used in the Atomic Editor. |
+[The 3D Gizmo] (The-3D-Gizmo) | Describes the three gizmos used in the Atomic Editor |
+[Heightmaps] (heightmaps) | How heightmaps work and how they are imported into the engine |
