@@ -17,7 +17,7 @@ Now, we'll take a look at how to import a heightmap in the [Atomic Editor](the-a
 <img src="https://s15.postimg.org/fmh5k9jl7/heightmaps_terrain_Options.png" align="right" width="230">
 <img src="https://s17.postimg.org/52ixky067/heightmaps_select_Scene.png" align="left" vspace="5">
 **<- 1) Select your scene in the Hierarchy**<br/>
-In the lower left corner (read ["The Atomic Editor"](the-atomic-editor) if you're in doubt) and choose the scene that you wish to create a terrain on.
+In the lower left corner (read ["The Atomic Editor"](the-atomic-editor) if you're in doubt), find the scene that you wish to create a terrain on.
 <br/><br/>
 <img src="https://s22.postimg.org/t53pny3kx/heightmaps_make_Terrain.png" align="left" width="231" vspace="10">
 <br/>**<- 2) Create a "Terrain" component**<br/>
