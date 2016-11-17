@@ -3,6 +3,8 @@
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
 Here's a list of pages that is geared towards the newbeginner.
 
+[**Frequently asked questions**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
+
 **Building From Source**
 * [Quick and Easy Way (Windows, Mac, Linux)](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way)
 * [Detailed instructions for building on Linux](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux)
