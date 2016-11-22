@@ -33,7 +33,7 @@ After this, you can install all the packages you need:
 <img align="left" src="https://atomicwiki.us/atomicwiki_imgs/atomicLogo.png" height="60" hspace="5" vspace="3">Now it's time to start building the engine itself.
 The process lies within cloning the repository via git, running the build command, and voila - there you have it. So let's get to it:
 
-Start by cloning the AtomicGameEngine repository recursively via git:
+Start by cloning the AtomicGameEngine repository recursively via git (you may need to install git with `sudo apt-get install git` first):
 
     # git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine /home/YOUR_USER/SPECIFY_LOCATION
 
