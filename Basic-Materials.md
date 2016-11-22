@@ -13,9 +13,12 @@ Now, I want to add a material to this chair to make it look a tad more fancy.<br
 **1) Create a new material**<br/>
 Start out by creating a new material that we are going to be modifying and using. In the Project Section (see [The Atomic Editor](the-atomic-editor) if you're in doubt), right-click and choose `Create Material`. In this case, I create a new material inside the `Materials` folder.
 <br/><br/><br/><br/><br/>
-<img src="https://s15.postimg.org/ga6lzsxdn/add_Texture.png" align="left" width="300" vspace="60">
+<img src="https://s16.postimg.org/3m2oqbw2d/add_Texture.png" align="left" width="300" vspace="60">
 **2) Modify the material**<br/>
 When the material has been created, you'll be able to see its values in the inspector. In this overview, we won't cover all these features - the focus will be on applying a texture to this material, and thereafter putting it onto the chair model.<br/>
-Locate the `Texture` section inside the inspector, click on the ´diffuse´ dropdown and navigate to a texture that you have imported into your project. 
+Locate the `Texture` section inside the inspector, click on the `diffuse` dropdown and navigate to a texture that you have imported into your project. Now, click on `Save` on the bottom of the inspector.
+> If you don't click `Save`, you won't be able to see the material when building and running your project in the Atomic Player.
+
+
 
 
