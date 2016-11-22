@@ -19,7 +19,7 @@ When the material has been created, you'll be able to see its values in the insp
 Locate the `Texture` section inside the inspector, click on the `diffuse` dropdown and navigate to a texture that you have imported into your project. Now, click on `Save` on the bottom of the inspector.<br/>
 
 <br/>
-**4) Apply the material to the object**<br/>
+**3) Apply the material to the object**<br/>
 Now, you can drag the material from the Project Section onto your object. The 3D viewport will automatically be updated, and you'll be able to see the material.<br/>
 ![](https://s12.postimg.org/8r2a6k9r1/applymat.gif)
 
