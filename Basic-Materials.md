@@ -12,7 +12,7 @@ Now, I want to add a material to this chair to make it look a tad more fancy.<br
 **1) Create a new material**<br/>
 <img src="https://s14.postimg.org/spvpgzjk1/create_Material.png" align="left" width="300">
 Start out by creating a new material that we are going to be modifying and using. In the Project Section (see [The Atomic Editor](the-atomic-editor) if you're in doubt), right-click and choose `Create Material`. In this case, I create a new material inside the `Materials` folder.
-<br/><br/><br/><br/>
+<br/><br/><br/><br/><br/>
 <img src="https://s15.postimg.org/ga6lzsxdn/add_Texture.png" align="left" width="300" vspace="60">
 **2) Modify the material**<br/>
 When the material has been created, you'll be able to see its values in the inspector. In this overview, we won't cover all these features - the focus will be on applying a texture to this material, and thereafter putting it onto the chair model.<br/>
