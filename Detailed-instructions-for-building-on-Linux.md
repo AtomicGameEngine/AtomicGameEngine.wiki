@@ -48,12 +48,24 @@ Now, we can run the build script which is called "Build_AtomicEditor.sh":
 
 You can add flags to this command according to your needs:
 
+## Flags
+
 | Flag               | Description                                             |
 | ------------------ | --------------------------------------------------------|
+| `--help`           | Displays all these flags                                |
+| `--with-android`   | Build with Android platform support                     |
+| `--with-ios`       | Build with iOS platform support                         | 
+| `--with-web`       | Build with web platform support                         |
+| `--opengl`         | Enable OpenGL renderer (if on Windows)                  |
+| `--d3d11`          | Enable DirectX 11 renderer (if on Windows)              |
+| `--debug`          | Build debug version of the editor and associated platform runtimes |
 | `--noclean`        | Do not clean before building, useful during development |
 | `--nonet`          | Build without AtomicNET C# scripting support            |
-| `--with-docs`      | Build and install API documents into the editor         |
-| `--noexamples`    | Installs the editor without examples                        |
+| `--with-docs`      | Build and install API documents into the editor (requires npm on path) |
+| `--no-examples`    | Don't include examples with editor                      |
+| `--trask=name`     | Build the specified task (for development)              |
+| `--package`          | Packages the editor to Artifacts/Dist                   |
+
 > The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
 
 For example, if you want to build the engine without examples, use:
