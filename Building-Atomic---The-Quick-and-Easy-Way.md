@@ -15,7 +15,7 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
 Build_AtomicEditor.bat
 ```
-> You can add flags to this command - read more about that [here](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux) <br/>
+> You can add flags to this command - read more about that [here](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux#flags) <br/>
 
 4) Your build of the AtomicEditor will be built in Artifacts/AtomicEditor.
 
