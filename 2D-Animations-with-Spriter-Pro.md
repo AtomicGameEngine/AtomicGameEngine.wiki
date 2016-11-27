@@ -31,5 +31,11 @@ In this case, the animation name is `Default`.
 **Create a new empty node**<br/>
 Select your scene inside of Atomic, and in the Hierarchy section, use `Create` > `Node` to make a new [node](node). <br/> <br/>
 <img src="https://s22.postimg.org/w62kf7tch/create_Component.png" align="left" width="300">
-**Create and modify an `AnimatedSprite2D` component** <br/>
-In the inspector, click on `Create Component` and navigate to `2D` > `AnimatedSprite2D`.
+**Create an `AnimatedSprite2D` component** <br/>
+In the inspector, click on `Create Component` and navigate to `2D` > `AnimatedSprite2D`. <br/><br/>
+**Modify the component to your needs** <br/>
+The three main fields you need to take care of: <br/>
+**Entity**: Whatever you have set the name of this entity inside of Spriter. <br/>
+**Animation Set**: When clicking on the three dots, Atomic will present you with all files inside your project with the Spriter Pro project extension *(.scml)*. Choose the desired project file. <br/>
+**Animation** Whatever animation you want to be played. In this case, the animation is named `Default`. <br/>
+<div><img src="https://s3.postimg.org/qspwvsnwz/modify_Component_Spriter.png"></div>
