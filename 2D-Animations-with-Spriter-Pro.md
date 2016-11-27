@@ -38,4 +38,4 @@ The three main fields you need to take care of: <br/>
 **Entity**: Whatever you have set the name of this entity inside of Spriter. <br/>
 **Animation Set**: When clicking on the three dots, Atomic will present you with all files inside your project with the Spriter Pro project extension *(.scml)*. Choose the desired project file. <br/>
 **Animation** Whatever animation you want to be played. In this case, the animation is named `Default`. <br/>
-<div><img src="https://s3.postimg.org/qspwvsnwz/modify_Component_Spriter.png"></div>
+<div><img src="https://s3.postimg.org/qspwvsnwz/modify_Component_Spriter.png" vspace=30"></div>
