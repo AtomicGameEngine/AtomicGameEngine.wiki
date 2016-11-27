@@ -16,3 +16,4 @@ Title             | Description                       |
 [The 3D Gizmo] (The-3D-Gizmo) | Describes the three gizmos used in the Atomic Editor |
 [Heightmaps] (heightmaps) | How heightmaps work and how they are imported into the engine |
 [Basic materials] (Basic-Materials) | How to add textures to your 3D models |
+[2D Animations with Spriter Pro] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro) | Adding animations to your project via Spriter Pro projects |
