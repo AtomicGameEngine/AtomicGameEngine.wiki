@@ -29,6 +29,7 @@ In this case, the animation name is `Default`.
 ## 3) Importing the animation into Atomic <br/>
 <img src="https://s21.postimg.org/3zgol1ndj/create_Node.png" align="left">
 **Create a new empty node**<br/>
-Select your scene inside of Atomic, and in the Hierarchy section, use `Create` > `Node` to make a new [node](node). <br/> <br/> <br/> <br/>
+Select your scene inside of Atomic, and in the Hierarchy section, use `Create` > `Node` to make a new [node](node). <br/> <br/>
 <img src="https://s22.postimg.org/w62kf7tch/create_Component.png" align="left" width="300">
-**Create an `AnimationSprite2D` component** <br/>
+**Create and modify an `AnimatedSprite2D` component** <br/>
+In the inspector, click on `Create Component` and navigate to `2D` > `AnimatedSprite2D`.
