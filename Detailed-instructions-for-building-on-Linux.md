@@ -63,7 +63,7 @@ You can add flags to this command according to your needs:
 | `--nonet`          | Build without AtomicNET C# scripting support            |
 | `--with-docs`      | Build and install API documents into the editor (requires npm on path) |
 | `--no-examples`    | Don't include examples with editor                      |
-| `--trask=name`     | Build the specified task (for development)              |
+| `--task=name`     | Build the specified task (for development)              |
 | `--package`          | Packages the editor to Artifacts/Dist                   |
 
 > The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
