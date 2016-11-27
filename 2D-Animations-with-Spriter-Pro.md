@@ -1,4 +1,4 @@
-![](https://s3.postimg.org/aui716t4z/spriterproheader.png)
+![](https://s12.postimg.org/vh1ytkbm5/spriterproheader.png)
 
 ### 2D Animations with Spriter Pro
 
