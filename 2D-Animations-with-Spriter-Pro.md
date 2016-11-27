@@ -37,5 +37,9 @@ In the inspector, click on `Create Component` and navigate to `2D` > `AnimatedSp
 The three main fields you need to take care of: <br/>
 **Entity**: Whatever you have set the name of this entity inside of Spriter. <br/>
 **Animation Set**: When clicking on the three dots, Atomic will present you with all files inside your project with the Spriter Pro project extension *(.scml)*. Choose the desired project file. <br/>
-**Animation** Whatever animation you want to be played. In this case, the animation is named `Default`. <br/>
-<div><img src="https://s3.postimg.org/qspwvsnwz/modify_Component_Spriter.png" vspace=30"></div>
+**Animation**: Whatever animation you want to be played. In this case, the animation I want to play is named `Default`. <br/>
+<div><img src="https://s3.postimg.org/qspwvsnwz/modify_Component_Spriter.png" vspace=30"></div> <br/>
+
+## Conclusion
+<img src="https://s14.postimg.org/q8hxhp7td/3dviewportthumbnail.png" align="left" width="177">
+You should be able to see a thumbnail from the animation inside Atomic's 3D viewport. When running the application, the [result](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro#2d-animations-with-spriter-pro) should be displayed.
