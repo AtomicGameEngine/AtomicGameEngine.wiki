@@ -53,11 +53,11 @@ You can add flags to this command according to your needs:
 | `--noclean`        | Do not clean before building, useful during development |
 | `--nonet`          | Build without AtomicNET C# scripting support            |
 | `--with-docs`      | Build and install API documents into the editor         |
-| `--with-examples`  | Install examples into the editor                        |
+| `--no-examples`    | Installs the editor without examples                        |
 > The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
 
-For example, if you want to build the engine with examples (which is recommended for newbeginners!), use:
+For example, if you want to build the engine without examples, use:
 
-    sh Build_AtomicEditor.sh --with-examples
+    sh Build_AtomicEditor.sh --no-examples
 
 When it has finished building, navigate to the installation directory - the Atomic Editor is inside /Artifacts/AtomicEditor.
