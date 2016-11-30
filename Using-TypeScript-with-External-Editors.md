@@ -23,12 +23,11 @@ Additionally, you can use a linter to help identify some style and best practice
 [https://atom.io/packages/linter](https://atom.io/packages/linter)<br/>
 [https://atom.io/packages/linter-tslint](https://atom.io/packages/linter-tslint)
 
-<br/>
 ## Using VSCode as an External Editor
 First, make sure you have a copy of VSCode installed - it can be found @ [https://code.visualstudio.com](https://code.visualstudio.com), and is, just as Atom, available on all major platforms. <br/>
 
 In VSCode, open the root of your project folder. Now, you will need to configure a Task Runner - you can do this by opening the Command Palette (`View > Command Palette` or `CMD`/`CTRL + SHIFT + P`) and finding `Tasks: Configure Task Runner`.<br/>
-<img src="https://s16.postimg.org/njbgiiadh/command_Palette.png" vspace="12.5"><br/>
+<img src="https://s16.postimg.org/njbgiiadh/command_Palette.png" vspace="1"><br/>
 Select `TypeScript: tsconfig.json` in the task runners available. Now, you should be able to edit your TypeScript and add new scripts inside of VSCode. To Build, press `CMD`/`CTRL + SHIFT + B`.<br/>
 
 <img src="http://image.flaticon.com/icons/svg/261/261094.svg" align="left" width="25"> If you're on Linux, you may have to install TypeScript using `sudo npm install -g typescript` first.
