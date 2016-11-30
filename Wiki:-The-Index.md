@@ -19,3 +19,7 @@ If you're a newbeginner, we recommend looking at the [Getting Started](https://g
 | [Building with QTCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator) | How to build the engine in QTCreator |
 
 ### Scripting
+
+| Title                                      | Description    |
+| ------------------------------------------ | -------------- |
+| [Using TypeScript with<br/> External Editors](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Using-TypeScript-with-External-Editors)| Instructions on how to script with TypeScript using Atom & VSCode |
