@@ -1,4 +1,4 @@
-![](https://atomicwiki.us/atomicwiki_imgs/wikiHome_header.png)
+![](https://s4.postimg.org/uytdnt3rh/wik_Iheader.png)
 
 ### Atomic Game Engine Wiki
 Welcome to the Wiki! <br/>
