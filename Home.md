@@ -13,7 +13,7 @@ Remember, when you have issues or questions, please use the [Q&A site](https://q
 #### Documentation, Videos & Examples
 <img align="left" src="http://www.clker.com/cliparts/0/H/d/l/l/t/arrow-right-th.png" height="66" hspace="10" vspace="3">
 * [API docs](http://docs.atomicgameengine.com/api/modules/atomic.html)
-* [Quickstart](http://atomicgameengine.com/learn/)
+* [Getting Started with Atomic](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)
 * [Examples](https://github.com/AtomicGameEngine/AtomicExamples)  
 
 ---
