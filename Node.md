@@ -3,6 +3,7 @@
 # Nodes
 
 A node is an instance in your project. For example, 3D & 2D instances, lights and cameras are all nodes.
+Detailed information about nodes can be found at the [Urho3D wiki](https://github.com/urho3d/Urho3D/wiki/First-Project#basic-functionality-the-node-model).
 
 ![](https://s15.postimg.org/5wbr631az/nodes.png)
 
