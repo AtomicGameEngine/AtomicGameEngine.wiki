@@ -17,6 +17,7 @@ If you're a newbeginner, we recommend looking at the [Getting Started](https://g
 | [Building with VS2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015) | How to build the engine in Visual Studio 2015
 | [Building with XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode) | How to build the engine in XCode on macOS |
 | [Building with QTCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator) | How to build the engine in QTCreator |
+| [Debug development build](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build) | Explanis how to set up a debug development build on Linux, macOS & Windows using QTCreator or Visual Studio. |
 
 ### Scripting
 
