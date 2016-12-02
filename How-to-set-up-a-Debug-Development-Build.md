@@ -1,4 +1,4 @@
-![](https://s14.postimg.org/vrmefjfbl/debugbuild_header.png)
+![](images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/header.png)
 
 # Debug Development Builds
 
@@ -22,25 +22,25 @@ First, you need to download and install QTCreator. You can get it @ [https://www
 
 **Configure the project** <br/>
 Open QTCreator and select `File > Open File or Project`. <br/>
-<img src="https://s15.postimg.org/mvkswqegb/open_QT.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtOpenProject.png" vspace="10"> <br/>
 Navigate to the root of the repository you just pulled down, and open `CMakeLists.txt`. <br/>
-<img src="https://s13.postimg.org/s9wv2n4lz/select_CMake_Lists.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtSelectCMakeLists.png" vspace="10"> <br/>
 At this point, leave everything as-is and click `Configure Project`. <br/>
 Wait until QT is finished setting up the project for you. Now, in order to speed up compilation time, navigate to `Project > Build Steps` and add the `-j4` argument. <br/>
-<img src="https://s11.postimg.org/h95cl1os3/ezgif_com_video_to_gif_1.gif" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtAddArgument.gif" vspace="10"> <br/>
 **Start debugging** <br/>
 Select `Debug` and choose `Atomic Editor` in the lower left of QTCreator. <br/>
-<img src="https://s12.postimg.org/jq48jhl3x/select_Debug.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtDebugMode.png" vspace="10"> <br/>
 Build the project by navigating to `Build > Build All` or using `CMD`/`CTRL + SHIFT + B`.
-<img src="https://s11.postimg.org/ce0wmwvqb/image.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtBuild.png" vspace="10"> <br/>
 Navigate to whatever file you'd like to debug and create a *breakpoint* by clicking a line of code in the left gutter.
-<img src="https://s15.postimg.org/br8zb4fnv/breakpoint.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtBreakpoint.png" vspace="10"> <br/>
 Finally, you can start debugging the engine by navigating to `Debug > Start Debugging` or using `F5`. <br/>
-<img src="https://s11.postimg.org/9e2rggxv7/startdebugging.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtStartDebugging.png" vspace="10"> <br/>
 QTCreator should start debugging for you, and once the breakpoint has been hit, you will be able to inspect variables and view the callstack. <br/>
-<img src="https://s15.postimg.org/cgdecfa3f/local_Callstack.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtVariablesCallstack.png" vspace="10"> <br/>
 You can also debug an Atomic project by launching the editor in player mode. To do so, select the `Project` tab on the left and under the `Run` settings, add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
-<img src="https://s18.postimg.org/d61trllh5/run_Settings.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtRunSettings.png" vspace="10"> <br/>
 
 ## Setting up a development build with Visual Studio 2015/2017 on Windows <br/>
 **Install Visual Studio** <br/>
@@ -53,21 +53,21 @@ Open `cmd` and change directory to the root of the repository you just pulled do
 cd C:\Users\User\path_to_repository
 ```
 Now, type in `CMake_VS2015.bat` or `CMake_VS2017.bat` depending on the version of Visual Studio you have. <br/>
-<img src="https://s13.postimg.org/i88rv5zrb/firstcommands.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/cmdCommands.png" vspace="10"> <br/>
 When it's finished, it'll have created a new folder for you in the same location as the root repository folder. From here, open `Atomic.sln` with Visual Studio. <br/>
-<img src="https://s11.postimg.org/byakdgnhv/directory.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/folderLayout.png" vspace="10"> <br/>
 Once the solution is prepared for you, set `AtomicEditor` as the startup project. <br/>
-<img src="https://s14.postimg.org/od4ik3box/startup_Project.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsStartupProject.png" vspace="10"> <br/>
 Build the solution by navigating to `Build > Build Solution` or using `F6`. <br/>
-<img src="https://s17.postimg.org/gkollg3of/build_Solution.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsBuildSolution.png" vspace="10"> <br/>
 
 **Start debugging** <br/>
 Once the build is complete, open the source file you want to debug and set a *breakpoint* by clicking on a line of code in the left gutter. <br/>
-<img src="https://s14.postimg.org/nddsszn2p/set_Breakpoint.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsStartDebugging.png" vspace="10"> <br/>
 Now, you can start debugging the project by navigating to `Debug > Start Debugging` or using `F5`. <br/>
-<img src="https://s12.postimg.org/ajhky9lcd/start_Debugging.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsRunDebug.png" vspace="10"> <br/>
 Visual Studio should now start debugging the engine. Once the breakpoint has been hit, you'll be able to inspect variables and view the callstack. <br/>
-<img src="https://s15.postimg.org/rsnhpxz0r/local_callstack.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsVariablesCallstack.png" vspace="10"> <br/>
 You can also debug an Atomic project by launching the editor in player mode. To do so, navigate to the project properties and add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
-<img src="https://s18.postimg.org/jq4izljfd/project_Arguments.png" vspace="10">
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsAddArgument.png" vspace="10">
 

@@ -1,4 +1,4 @@
-![](https://s15.postimg.org/l85jlcuuj/components_header.png)
+![](images/repo/Getting_Started/components/header.png)
 
 # Components
 
@@ -9,8 +9,8 @@ Noticeable Components used often are Node, StaticModel and JS/CSComponent.
 ---
 
 ### Creating new components
-<img src="https://s14.postimg.org/nimvq56s1/components.png" align="right" height="449"/>
-<img src="https://s13.postimg.org/wmq9cvi1j/createcomponent.png" align="left" vspace="11"/>
+<img src="images/repo/Getting_Started/components/componentExamples.png" align="right" height="449"/>
+<img src="https://s13.postimg.org/wmq9cvi1j/createComponentMenu.png" align="left" vspace="11"/>
 **In the [Atomic Editor](the atomic editor)**</br>
 
 Components are exposed to the Atomic Editor within the inspector (see picture on the right). The inspector contains all of the components currently attached to the selected Node.

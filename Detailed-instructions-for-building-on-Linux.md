@@ -1,4 +1,4 @@
-![](https://atomicwiki.us/atomicwiki_imgs/linuxInstallation_header.png)
+![](images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/header.png)
 
 **Introduction** <br/>
 The Atomic Game Engine can also be installed on Linux. For JavaScript and TypeScript, the built-in [Monaco](https://github.com/Microsoft/monaco-editor) editor can be used, and bundled with [MonoDevelop](https://github.com/mono/monodevelop), C# can be utilized as well. These instructions are for Debian-based distributions.
@@ -6,7 +6,7 @@ The Atomic Game Engine can also be installed on Linux. For JavaScript and TypeSc
 > If you want to skip installing MonoDevelop and build the engine without C# support, you can skip this first step.
 
 **1) Installing MonoDevelop** <br/> <br/>
-<img align="left" src="https://atomicwiki.us/atomicwiki_imgs/linuxInstallation_monoLogo.png" height="50" hspace="10" vspace="3">Before you can start building the engine itself, you will need to install MonoDevelop. Start by adding the Mono Project GPG signing key and the package repository to your system:
+<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/monoDevelopLogo.png" height="50" hspace="10" vspace="3">Before you can start building the engine itself, you will need to install MonoDevelop. Start by adding the Mono Project GPG signing key and the package repository to your system:
 
     # sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
     
@@ -30,7 +30,7 @@ After this, you can install all the packages you need:
     # sudo apt-get install referenceassemblies-pcl mono-devel mono-complete monodevelop
 
 **2) Installing the Atomic Game Engine** <br/> <br/>
-<img align="left" src="https://atomicwiki.us/atomicwiki_imgs/atomicLogo.png" height="60" hspace="5" vspace="3">Now it's time to start building the engine itself.
+<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Now it's time to start building the engine itself.
 The process lies within cloning the repository via git, running the build command, and voila - there you have it. So let's get to it:
 
 Start by cloning the AtomicGameEngine repository recursively via git (you may need to install git with `sudo apt-get install git` first):

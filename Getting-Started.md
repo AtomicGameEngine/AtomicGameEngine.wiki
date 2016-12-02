@@ -1,4 +1,4 @@
-![](https://s12.postimg.org/7v8a7quz1/gettingstartedheader.png)
+![](images/repo/Getting_Started/gettingStarted_header.png)
 
 ### Getting Started
 

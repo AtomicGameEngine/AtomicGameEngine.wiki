@@ -1,19 +1,19 @@
-![](https://s22.postimg.org/9d0pwxlox/projectstructureheader.png)
+![](images/repo/Getting_Started/project-structure/header.png)
 
 # Project Structure
 
 When making a new project in the Atomic Game Engine, a project folder is created for you at a specified location on your hard drive. The root of the folder looks like this:
 
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• Cache<br/>
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• Resources<br/>
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• Settings<br/>
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• Cache<br/>
-<img align="left" src="http://www.clker.com/cliparts/0/9/0/f/1194994554718174540filesave.svg.thumb.png" height="17" vspace="3" hspace="1">• [ProjectName.atomic]<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• Cache<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• Resources<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• Settings<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• Cache<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/fileIcon.png" height="17" vspace="3" hspace="1">• [ProjectName.atomic]<br/>
 
 If you have C# enabled in your project, you will have these folders as well:
 
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• AtomicNET<br/>
-<img align="left" src="http://www.clker.com/cliparts/4/7/a/3/11949944471881961074ark_open.svg.thumb.png" height="17">• Project<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• AtomicNET<br/>
+<img align="left" src="images/repo/Getting_Started/project-structure/folderIcon.png" height="17">• Project<br/>
 
 ---
 

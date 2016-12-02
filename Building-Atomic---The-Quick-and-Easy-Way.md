@@ -1,11 +1,11 @@
-![](https://s15.postimg.org/4y5q81bqz/quickandeasywayheader.png)
+![](images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/header.png)
 
 ### Quick and Easy Way:
 
 ---
 
 #### Windows
-<img align="left" src="http://image.flaticon.com/icons/svg/220/220215.svg" height="40" hspace="8" vspace="0">
+<img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
 1) Make sure to have Visual Studio 2015 installed with a C++ compiler and have CMAKE on your PATH. <br/>
 2) Clone the AtomicGameEngine repository recursively:
 ```
@@ -22,7 +22,7 @@ Build_AtomicEditor.bat
 ---
 
 #### Mac
-<img align="left" src="http://image.flaticon.com/icons/svg/9/9526.svg" height="40" hspace="8" vspace="0">
+<img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/macIcon.png" height="40" hspace="8" vspace="0">
 1) Install XCode and CMAKE, making sure CMAKE is on your path  
 2) Clone the AtomicGameEngine repository recursively:  
 ```
@@ -41,14 +41,14 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 The following instructions will install the Atomic Game Engine without C# support.
 To install with C# support, read [this page](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux).
 
-<img align="left" src="http://image.flaticon.com/icons/svg/101/101667.svg" height="40" hspace="9" vspace="0">
+<img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/debianIcon.png" height="40" hspace="9" vspace="0">
 1)  Install prerequisite packages:  
 **Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.* 64 bit:** 
  
 ```
 sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
 ```  
-<img align="left" src="http://findicons.com/files/icons/2773/pictonic_free/512/lin_fedora.png" height="38" hspace="7" vspace="0">
+<img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/fedoraIcon.png" height="38" hspace="7" vspace="0">
 1)  Install prerequisite packages:  
 **Fedora/CentOS 7.2 64 bit:**  
 
