@@ -3,7 +3,10 @@
 # Debug Development Builds
 
 If you're keen on it, you can build the Atomic Game Engine for yourself. <br/>
-A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects.
+A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects. <br/>
+
+**Jump to:** [QTCreator on Linux and macOS](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-) <br/>
+**Jump to:** [Visual Studio on Windows](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-)
 
 ## Clone the repository (for all platforms) <br/>
 
@@ -39,7 +42,7 @@ QTCreator should start debugging for you, and once the breakpoint has been hit, 
 You can also debug an Atomic project by launching the editor in player mode. To do so, select the `Project` tab on the left and under the `Run` settings, add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
 <img src="https://s18.postimg.org/d61trllh5/run_Settings.png" vspace="10"> <br/>
 
-## Setting up a development build with Visual Studio 2015/2017 <br/>
+## Setting up a development build with Visual Studio 2015/2017 on Windows <br/>
 **Install Visual Studio** <br/>
 You may either install Visual Studio 2015 or 2017 - they can both be downloaded @ [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install a C++ compiler as well. <br/>
 Additionally, you also need to download and install CMake which can be downloaded @ [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
