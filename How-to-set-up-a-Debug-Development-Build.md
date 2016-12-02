@@ -32,7 +32,7 @@ Build the project by navigating to `Build > Build All` or using `CMD`/`CTRL + SH
 <img src="https://s11.postimg.org/ce0wmwvqb/image.png" vspace="10"> <br/>
 Navigate to whatever file you'd like to debug and create a *breakpoint* by clicking a line of code in the left gutter.
 <img src="https://s15.postimg.org/br8zb4fnv/breakpoint.png" vspace="10"> <br/>
-Finally, you can start debugging the engine by navigating to `Debug > Start Debugging` or using `F5`.
+Finally, you can start debugging the engine by navigating to `Debug > Start Debugging` or using `F5`. <br/>
 <img src="https://s11.postimg.org/9e2rggxv7/startdebugging.png" vspace="10"> <br/>
 QTCreator should start debugging for you, and once the breakpoint has been hit, you will be able to inspect variables and view the callstack. <br/>
 <img src="https://s15.postimg.org/cgdecfa3f/local_Callstack.png" vspace="10"> <br/>
