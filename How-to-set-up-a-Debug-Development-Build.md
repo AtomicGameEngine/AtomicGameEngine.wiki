@@ -39,3 +39,32 @@ QTCreator should start debugging for you, and once the breakpoint has been hit, 
 You can also debug an Atomic project by launching the editor in player mode. To do so, select the `Project` tab on the left and under the `Run` settings, add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
 <img src="https://s18.postimg.org/d61trllh5/run_Settings.png" vspace="10"> <br/>
 
+## Setting up a development build with Visual Studio 2015/2017 <br/>
+**Install Visual Studio** <br/>
+You may either install Visual Studio 2015 or 2017 - they can both be downloaded @ [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install a C++ compiler as well. <br/>
+Additionally, you also need to download and install CMake which can be downloaded @ [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
+
+**Configure the project** <br/>
+Open `cmd` and change directory to the root of the repository you just pulled down:
+```
+cd C:\Users\User\path_to_repository
+```
+Now, type in `CMake_VS2015.bat` or `CMake_VS2017.bat` depending on the version of Visual Studio you have. <br/>
+<img src="https://s13.postimg.org/i88rv5zrb/firstcommands.png" vspace="10"> <br/>
+When it's finished, it'll have created a new folder for you in the same location as the root repository folder. From here, open `Atomic.sln` with Visual Studio. <br/>
+<img src="https://s11.postimg.org/byakdgnhv/directory.png" vspace="10"> <br/>
+Once the solution is prepared for you, set `AtomicEditor` as the startup project. <br/>
+<img src="https://s14.postimg.org/od4ik3box/startup_Project.png" vspace="10"> <br/>
+Build the solution by navigating to `Build > Build Solution` or using `F6`. <br/>
+<img src="https://s17.postimg.org/gkollg3of/build_Solution.png" vspace="10"> <br/>
+
+**Start debugging** <br/>
+Once the build is complete, open the source file you want to debug and set a *breakpoint* by clicking on a line of code in the left gutter. <br/>
+<img src="https://s14.postimg.org/nddsszn2p/set_Breakpoint.png" vspace="10"> <br/>
+Now, you can start debugging the project by navigating to `Debug > Start Debugging` or using `F5`. <br/>
+<img src="https://s12.postimg.org/ajhky9lcd/start_Debugging.png" vspace="10"> <br/>
+Visual Studio should now start debugging the engine. Once the breakpoint has been hit, you'll be able to inspect variables and view the callstack. <br/>
+<img src="https://s15.postimg.org/rsnhpxz0r/local_callstack.png" vspace="10"> <br/>
+You can also debug an Atomic project by launching the editor in player mode. To do so, navigate to the project properties and add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
+<img src="https://s18.postimg.org/jq4izljfd/project_Arguments.png" vspace="10">
+
