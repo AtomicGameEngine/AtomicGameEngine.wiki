@@ -6,7 +6,7 @@
 
 #### Windows
 <img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
-1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and when using VS2015 have CMAKE on your PATH. <br/>
+1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and when using VS2015 have CMake on your PATH. <br/>
 2) Clone the AtomicGameEngine repository recursively:
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
@@ -23,7 +23,7 @@ Build_AtomicEditor.bat
 
 #### Mac
 <img align="left" src="images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/macIcon.png" height="40" hspace="8" vspace="0">
-1) Install XCode and CMAKE, making sure CMAKE is on your path  
+1) Install XCode and CMake, making sure CMake is on your path  
 2) Clone the AtomicGameEngine repository recursively:  
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
