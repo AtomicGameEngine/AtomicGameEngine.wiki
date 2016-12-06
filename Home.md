@@ -6,9 +6,27 @@
 A categorized list of all the pages within the Wiki.
 
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
-Here's a list of pages that is geared towards the newbeginner.
 
 [**Frequently asked questions**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
+
+### Atomic Resources
+
+#### API Reference
+
+<a href="http://docs.atomicgameengine.com/api/globals.html" target="_blank">JavaScript/TypeScript API Reference</a>
+
+*C# API Reference (Coming Soon)*
+
+*C++ API Reference (Coming Soon)*
+
+#### Atomic Community
+
+<a href="https://qa.atomicgameengine.com/" target="_blank">![](http://atomicgameengine.com/images/community/Community_QA.png)
+</a> <a href="https://www.facebook.com/groups/AtomicGameEngine/" target="_blank">
+![](http://atomicgameengine.com/images/community/Community_FB.png)
+</a> <a href="https://gitter.im/AtomicGameEngine/AtomicGameEngine" target="_blank">
+![](http://atomicgameengine.com/images/community/Community_Chat.png)
+</a>
 
 ---
 
