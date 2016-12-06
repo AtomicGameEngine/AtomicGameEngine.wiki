@@ -11,13 +11,7 @@ A categorized list of all the pages within the Wiki.
 
 ### Atomic Resources
 
-#### API Reference
-
-<a href="http://docs.atomicgameengine.com/api/globals.html" target="_blank">JavaScript/TypeScript API Reference</a>
-
-*C# API Reference (Coming Soon)*
-
-*C++ API Reference (Coming Soon)*
+**API References:** <a href="http://docs.atomicgameengine.com/api/globals.html" target="_blank">JavaScript/TypeScript</a>, *C# (Coming Soon)*, *C++ (Coming Soon)*
 
 #### Atomic Community
 
