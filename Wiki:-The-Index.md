@@ -12,12 +12,12 @@ If you're a newbeginner, we recommend looking at the [Getting Started](https://g
 
 | Title                                      | Description    |
 | ------------------------------------------ | -------------- |
-| [Building Atomic:<br/> The Quick and Easy Way](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way)| Quick and to-the-point instructions on building Atomic from source |
+| [Building the Atomic Editor:<br/> The Quick and Easy Way](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way)| Quick and easy instructions on building the Atomic Editor from source, anyone can do it! |
 | [Detailed Instructions on<br/>building on Linux with C#](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux) | Detailed instructions for how to build the engine from source, bundled with MonoDevelop for C#, in a Linux environment |
-| [Building with VS2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015) | How to build the engine in Visual Studio 2015
-| [Building with XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode) | How to build the engine in XCode on macOS |
-| [Building with QTCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator) | How to build the engine in QTCreator |
-| [Debug development build](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build) | Explains how to set up a debug development build on Linux, macOS & Windows using QTCreator or Visual Studio. |
+| [Developing with VS2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015) | How to setup a development environment for native C++ using Visual Studio 2015
+| [Developing with XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode) | How to setup a development environment for native C++ using XCode |
+| [Developing with QtCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator) | How to setup a development environment for native C++ using QtCreator |
+| [How to Debug Native Code](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build) | Explains how to set up a debug development build on Linux, macOS & Windows using QtCreator or Visual Studio. |
 
 ### Scripting
 
