@@ -1,4 +1,4 @@
-![](images/repo/homeHeader.png)
+![](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/homeHeader.png)
 
 ### Atomic Game Engine Wiki
 
