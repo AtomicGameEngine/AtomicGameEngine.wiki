@@ -1,0 +1,5 @@
+[[images/repo/cookbook/cookbook.png]]
+
+# The Atomic Cookbook
+
+Here, you'll find a list of recipes for getting things done with Atomic. This includes features currently in development, solutions to problems off the beaten path, and information that hasn't been surfaced in other resources, but can be valuableto artists and developers alike.<br/>
