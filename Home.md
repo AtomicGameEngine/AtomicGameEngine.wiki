@@ -12,6 +12,8 @@ A categorized list of all the pages within the Wiki.
 
 **API References:** <a href="http://docs.atomicgameengine.com/api/modules/atomic.html" target="_blank">JavaScript/TypeScript</a>, <a href="http://docs.atomicgameengine.com/csharp/AtomicEngine/" target="_blank">C#</a>, and <a href="http://docs.atomicgameengine.com/cpp" target="_blank">C++</a>
 
+[The Atomic Cookbook](Atomic-Cookbook)
+
 #### Atomic Community
 
 <a href="https://qa.atomicgameengine.com/" target="_blank">![](http://atomicgameengine.com/images/community/Community_QA.png)
