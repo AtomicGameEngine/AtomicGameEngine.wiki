@@ -1,4 +1,4 @@
-[Back to Cookbook](Cookbook)
+[Back to Cookbook](Atomic-Cookbook)
 
 To import models into your scene using the Atomic Editor is as easy as dragging and dropping them on the models folder in the Atomic Editor UI or simply adding them to the models folder inside the directory structure of your project.
 
