@@ -1,6 +1,6 @@
 <img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**</u>
 
-[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Wiki:-The-Index)<br/>
+[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index)<br/>
 A categorized list of all the pages within the Wiki.
 
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
