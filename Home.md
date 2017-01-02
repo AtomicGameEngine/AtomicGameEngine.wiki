@@ -1,7 +1,7 @@
 [[images/repo/homeHeader.png]]
 ### Atomic Game Engine Wiki
 
-[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Wiki:-The-Index)<br/>
+[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index)<br/>
 A categorized list of all the pages within the Wiki.
 
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
