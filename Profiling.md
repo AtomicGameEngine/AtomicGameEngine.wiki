@@ -5,13 +5,13 @@ Atomic features realtime performance and memory metrics on desktop and mobile de
 
 Once enabled in the Atomic Editor, you will see profiling data for the editor itself.  While profiling is on, player sessions will also display profiling data by default.
 
-<image src="file://C:/Dev/atomic/AtomicGameEngine.wiki/images/repo/profiler/ToolProfilerMenu.jpg" />
+[[images/repo/profiler/ToolProfilerMenu.jpg]]
 
 ## Performance Profiling
 
 Profiling performance gives a hierarchical breakdown of individual engine methods
 
-<image src="file://C:/Dev/atomic/AtomicGameEngine.wiki/images/repo/profiler/ProfilePerformance.jpg" />
+[[images/repo/profiler/ProfilePerformance.jpg]]
 
 > Hierarchical application performance profiling of a basic 3d scene
 
@@ -21,7 +21,7 @@ Atomic has robust object tracking to help catch object leaks and related memory 
 
 #### Object Tracking
 
-<image src="file://C:/Dev/atomic/AtomicGameEngine.wiki/images/repo/profiler/ProfileMetrics.jpg" />
+[[images/repo/profiler/ProfileMetrics.jpg]]
 
 > When memory metrics are enabled, objects are tracked and instance counts can be displayed
 
@@ -44,7 +44,7 @@ The ```--autometrics``` command line option can be specified for both the Atomic
 
 The ```--playermetrics``` command line option can be specified for player applications.  This will automatically enable the Metrics subsystem and begin tracking objects starting at the beginning of application code (after the engine subsystems are created).
 
-<image src="file://C:/Dev/atomic/AtomicGameEngine.wiki/images/repo/profiler/deepmetrics.jpg" />
+[[images/repo/profiler/deepmetrics.jpg]]
 
 > When autometrics are enabled, object tracking begins with the Engine subsystem for deep tracking of core objects
 
@@ -66,6 +66,6 @@ public class Program
 
 Metrics command line options also work when launching from Visual Studio
 
-<image src="file://C:/Dev/atomic/AtomicGameEngine.wiki/images/repo/profiler/autometrics.jpg" />
+[[images/repo/profiler/autometrics.jpg]]
 
 > Example of adding --autometrics to Visual Studio C# command line options to track all engine objects
