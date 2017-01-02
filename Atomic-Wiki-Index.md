@@ -18,6 +18,7 @@ If you're a newbeginner, we recommend looking at the [Getting Started](https://g
 | [Developing with XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode) | How to setup a development environment for native C++ using XCode |
 | [Developing with QtCreator](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-QtCreator) | How to setup a development environment for native C++ using QtCreator |
 | [How to Debug Native Code](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build) | Explains how to set up a debug development build on Linux, macOS & Windows using QtCreator or Visual Studio. |
+| [Performance and Memory Profiling](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Profiling) | Explains how to use Atomic's built in profiling and object tracking |
 
 ### Scripting
 
