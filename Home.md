@@ -5,8 +5,10 @@
 A categorized list of all the pages within the Wiki.
 
 [**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
+Here's a list of pages that is geared towards the newbeginner.
 
-[**Frequently asked questions**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
+[**Frequently asked questions**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)<br/>
+Got any issues? Check to see if your question has been answered already.
 
 ### Atomic Resources
 
