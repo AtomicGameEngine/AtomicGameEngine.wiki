@@ -7,3 +7,4 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 1. [Changing how models are imported](Changing-how-models-are-imported)
 2. [Using TypeScript with External Editors](Using-TypeScript-with-External-Editors)
 3. [Changing the Code Editor's Display Settings](Changing-the-Code-Editor's-Display-Settings)
+4. [Debugging the Embedded WebView Editor](Debugging-the-Embedded-WebView-Editor)
