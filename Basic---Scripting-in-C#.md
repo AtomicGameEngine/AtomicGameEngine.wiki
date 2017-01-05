@@ -22,4 +22,60 @@ I created a project in the Atomic Game Engine using the Basic3D example. You may
 ----
 
 <img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/scripting/basics-scripting-in-csharp/componentAdded.png" align="left">
-The Project Section should now list the newly created component in the folder you created it in. Visual Studio might also have opened your new component up automatically (since this type of component is a .cs file). If not, click on the component in the Project Section, and Visual Studio will boot it up for ya.
+**Opening it in Visual Studio**<br/>The Project Section should now list the newly created component in the folder you created it in (in my case, it is the `Components` folder). Visual Studio might also have opened your new component up automatically since this type of component is a `.cs` file. If not, click on the component in the Project Section, and Visual Studio will boot it up for ya.
+
+----
+
+### Start coding
+Now that our component is ready to use, let's start coding. Since we chose the `Basic - C#` template, the code should currently look like this: <br/>
+```
+using System;
+using AtomicEngine;
+
+public class Component : CSComponent
+{
+
+    void Update(float timeStep)
+    {
+
+    }
+
+}
+```
+If you're just a bit familiar with programming, you'll have an idea of what's up here. But if you do not, fear not, it's not as bad as it looks. Don't worry too much about what is going on here, we'll be focusing mostly on what happens here: <br/>
+```
+void Update(float timeStep)
+    {
+
+    }
+```
+Whatever goes inside these two curly braces "`{ }`" will be updated at every frame at runtime - which basically means all the time. So let's add instructions inside of here that, all the time, checks if a key is being pressed - and if so, then moves the node that this component is attached to (we will attach this component to a node later on). <br/><br/>
+But first of all, we need to tell Atomic what keyboard input is. And this doesn't have to happen every frame, so let's add that line of code just above where it says `void Update(float timeStep)`. <br/>
+```
+Input input = AtomicNET.GetSubsystem<Input>();
+```
+So your code should look something like this now:
+```
+using System;
+using AtomicEngine;
+
+public class Component : CSComponent
+{
+    Input input = AtomicNET.GetSubsystem<Input>();
+    void Update(float timeStep)
+    {
+
+    }
+
+}
+```
+`Input` is a type of variable, just like an integer or a float. Then we name that variable `input`, and that variable is equal to an internal subsystem called `Input`. When we access this variable, it will allow us to access that subsystem, and then use its functions - checking whether a key is down or not, for example. <br/><br/>
+Now, inside of the `void Update(float timeStep)` curly braces, let's make magic happen. First, we need to check whether or not a key is being held down on the keyboard:
+```
+if ( input.GetKeyDown(Constants.KEY_D) )
+        {
+
+        }
+``` 
+Here, we access the variable named `input` we just created, and access one of its functions called `GetKeyDown`. This function checks whether a key is being held down or not - there is also another function called `GetKeyPress`, but that only returns true once, while `GetKeyDown` keeps returning true while a key is being held down. <br/>
+Then we access something called `Constants` and specify the keyboard key we would like to monitor - in this case, the "D" key.
