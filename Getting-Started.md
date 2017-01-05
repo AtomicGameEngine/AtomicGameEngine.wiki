@@ -1,4 +1,4 @@
-![](images/repo/Getting_Started/gettingStarted_header.png)
+![](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/Getting_Started/gettingStarted_header.png)
 
 ### Getting Started
 
@@ -17,3 +17,4 @@ Title             | Description                       |
 [Heightmaps] (heightmaps) | How heightmaps work and how they are imported into the engine |
 [Basic materials] (Basic-Materials) | How to add textures to your 3D models |
 [2D Animations with Spriter Pro] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/2D-Animations-with-Spriter-Pro) | Adding animations to your project via Spriter Pro projects |
+[Basic Scripting in C#](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Basic-Scripting-in-CSharp) | Shows how to move a node using C# scripting |
