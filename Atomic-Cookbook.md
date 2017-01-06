@@ -6,7 +6,7 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 
 ### Scripting
 
-- [Using TypeScript with External Editors](Using-TypeScript-with-External-Editors)
+- [Using VSCode and Atom for TypeScript instead of built in code editor](Using-TypeScript-with-External-Editors)
 - [Changing the Code Editor's Display Settings](Changing-the-Code-Editor's-Display-Settings)
 - [Debugging the Embedded WebView Editor](Debugging-the-Embedded-WebView-Editor)
 
