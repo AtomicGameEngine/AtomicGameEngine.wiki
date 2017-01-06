@@ -4,6 +4,8 @@ This is a recipe for setting up a basic TypeScript environment for working on th
   
 [[images/repo/cookbook/typescript.png]]  [[images/repo/cookbook/vscode.png]]
 
+### Setting up for Atomic Editor development
+
 This recipe will take a varying amount of time based on what tools are installed.  At least 15 minutes will be required to complete these steps:
    
 1. Build the Atomic Editor from source.  This isn't as scary as it may sound using these [simple one line instructions](Building-Atomic---The-Quick-and-Easy-Way).
