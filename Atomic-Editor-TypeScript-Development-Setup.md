@@ -43,7 +43,7 @@ Select `TypeScript: tsconfig.json` in the task runners available.
 
   [[images/repo/cookbook/atomiceditor_ts_setup.png]]
 
-  The Atomic Editor binary built in step 1 is in the Artifacts/AtomicEditor folder, run it and open the developer console using Developer > Show Console menu.  Near the top of the console log you should see ```"Hello Atomic Editor!"```
+  The Atomic Editor binary built in step 1 is in the Artifacts/AtomicEditor folder, run it and open the developer console using the ```Developer > Show Console``` menu.  Near the top of the console log you should see ```"Hello Atomic Editor!"```
 
   [[images/repo/cookbook/atomiceditor_run.png]]
 
