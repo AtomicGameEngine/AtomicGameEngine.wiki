@@ -22,7 +22,7 @@ In the lower left corner (read ["The Atomic Editor"](the-atomic-editor) if you'r
 <img src="images/repo/Getting_Started/heightmaps/createTerrainComponent.png" align="left" width="231" vspace="10">
 <br/>**<- 2) Create a "Terrain" component**<br/>
 In the inspector, you need to create a new component called "Terrain". It can be found under `Geometry > Terrain`. When it is created, the component options will look like what's shown to the picture on your right.
-<br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 **3) Import your heightmap**<br/>
 In the "Terrain" component options, the second option is the path to your heightmap. When clicking on the three dots besides the input field, you will be able to choose a picture in your Resources. Assuming you already have a heightmap imported somewhere in your resources, choose it here.
 <br/><br/>
