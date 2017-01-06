@@ -29,6 +29,8 @@
 "outDir": "../Artifacts/AtomicEditor/AtomicEditor.app/Contents/Resources/EditorData/AtomicEditor/EditorScripts",
 ```
 
+  (This will change the compile TypeScript to be output to the built Atomic Editor instead of the normal staging location)
+
 4. Open the *AtomicGameEngine*/Script folder in VSCode and configure a Task Runner - you can do this by opening the Command Palette (`View > Command Palette` or `CMD`/`CTRL + SHIFT + P`) and finding `Tasks: Configure Task Runner`.
 Select `TypeScript: tsconfig.json` in the task runners available. Now, you can edit TypeScript and add new scripts inside of VSCode!
 
