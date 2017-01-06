@@ -62,7 +62,7 @@ You can add flags to this command according to your needs:
 | `--noclean`        | Do not clean before building, useful during development |
 | `--nonet`          | Build without AtomicNET C# scripting support            |
 | `--with-docs`      | Build and install API documents into the editor (requires npm on path) |
-| `--no-examples`    | Don't include examples with editor                      |
+| `--noexamples`    | Don't include examples with editor                      |
 | `--task=name`     | Build the specified task (for development)              |
 | `--package`          | Packages the editor to Artifacts/Dist                   |
 
@@ -70,6 +70,6 @@ You can add flags to this command according to your needs:
 
 For example, if you want to build the engine without examples, use:
 
-    sh Build_AtomicEditor.sh --no-examples
+    sh Build_AtomicEditor.sh --noexamples
 
 When it has finished building, navigate to the installation directory - the Atomic Editor is inside /Artifacts/AtomicEditor.
