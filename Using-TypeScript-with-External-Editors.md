@@ -3,11 +3,11 @@
 
 ---
 
-Instead of the built-in Monaco editor, you may use an external editor instead. In this overview, we'll introduce you to how to use Atom and VSCode.
+Instead of the built-in Monaco editor, you may use an external editor. In this overview, we'll explain how to use Atom and VSCode.
 
-**1) Preparing a project for use with an external editor** <br/>
-First, create a new TypeScript in the Atomic Editor like you usually would.
-After that, navigate to `Developer > Plugins > TypeScript > Create External Editor Project`. <br/>
+## Setting up a New Project
+* Create a new TypeScript project in the Atomic Editor
+* Navigate to `Developer > Plugins > TypeScript > Create External Editor Project` <br/>
 <img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/scripting/using-typescript-with-external-editors/generateExternalProject.png" vspace="12.5"> <br/>
 This will generate a `tsconfig.json` file and copy over the latest `Atomic.d.ts` into your project directory.
 
@@ -20,7 +20,7 @@ When all these steps are done, open your root project folder inside of Atom, and
 
 Additionally, you can use a linter to help identify some style and best practice violations in your code:<br/>
 [https://atom.io/packages/linter](https://atom.io/packages/linter)<br/>
-[https://atom.io/packages/linter-tslint](https://atom.io/packages/linter-tslint)
+[https://atom.io/packages/linter-tslint](https://atom.io/packages/linter-tslint)  
 
 ## Using VSCode as an External Editor
 First, make sure you have a copy of VSCode installed - it can be found @ [https://code.visualstudio.com](https://code.visualstudio.com), and is, just as Atom, available on all major platforms. <br/>
