@@ -16,6 +16,8 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 
 ## Atomic Game Engine Development
 
+These recipes are for working on the Atomic Game Engine itself.
+
 ### Atomic Editor
 
 - [TypeScript Development Setup](Atomic-Editor-TypeScript-Development-Setup)
