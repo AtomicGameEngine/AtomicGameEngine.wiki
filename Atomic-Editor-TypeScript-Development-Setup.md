@@ -23,7 +23,7 @@
 "outDir": "../Artifacts/AtomicEditor/Resources/EditorData/AtomicEditor/EditorScripts",
 ```
 
-  **macOS** -
+  **macOS**
 
   ```json
 "outDir": "../Artifacts/AtomicEditor/AtomicEditor.app/Contents/Resources/EditorData/AtomicEditor/EditorScripts",
