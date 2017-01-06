@@ -25,3 +25,4 @@ If you're a newbeginner, we recommend looking at the [Getting Started](https://g
 | Title                                      | Description    |
 | ------------------------------------------ | -------------- |
 | [Using TypeScript with<br/> External Editors](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Using-TypeScript-with-External-Editors)| Instructions on how to script with TypeScript using Atom & VSCode |
+| [Basic Scripting in C#](Basic-Scripting-in-CSharp) | Simple programming instructions for those just getting into Atomic and C# |
