@@ -4,7 +4,7 @@
 
 Here, you'll find a list of all the goodness within the Wiki. They've been categorized for you, so it'll be easier to find. You can also use the search function on the right to find specific content. <br/>
 
-If you're a newbeginner, we recommend looking at the [Getting Started](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started) pages.
+If you're a new Atomic user, we recommend looking at the [Getting Started](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started) pages.
 
 ---
 
