@@ -2,7 +2,9 @@ The Atomic Editor application is a UI and script extension of the native ToolCor
 
 This is a recipe for setting up a basic TypeScript environment for working on the Atomic Editor (not projects).  The method described uses VSCode. It is also possible to use Atom with the TypeScript plugin. 
   
-[[images/repo/cookbook/typescript.png]]  [[images/repo/cookbook/vscode.png]]   
+[[images/repo/cookbook/typescript.png]]  [[images/repo/cookbook/vscode.png]]
+
+This recipe will take a varying amount of time based on what tools are installed.  At least 15 minutes will be required to complete these steps:
    
 1. Build the Atomic Editor from source.  This isn't as scary as it may sound using these [simple one line instructions](Building-Atomic---The-Quick-and-Easy-Way).
 
