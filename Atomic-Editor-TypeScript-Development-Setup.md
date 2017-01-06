@@ -39,7 +39,7 @@ This is a recipe for setting up a basic TypeScript environment for working on th
 4. Open the *AtomicGameEngine*/Script folder in VSCode and configure a Task Runner - you can do this by opening the Command Palette (`View > Command Palette` or `CMD`/`CTRL + SHIFT + P`) and finding `Tasks: Configure Task Runner`.
 Select `TypeScript: tsconfig.json` in the task runners available.  
 
-5. Open ```AtomicEditor/main.ts``` and modify the main method to output some text by adding ```console.log("Hello Atomic Editor!");```, then build by pressing `CMD`/`CTRL + SHIFT + B` (If you're on macOS/Linux and receive an error, you may have to install TypeScript using `npm install -g typescript`)
+5. Open ```AtomicEditor/main.ts``` and modify the main method to output some text by adding ```console.log("Hello Atomic Editor!");``` then build by pressing `CMD`/`CTRL + SHIFT + B` (If you're on macOS/Linux and receive an error, you may have to install TypeScript using `npm install -g typescript`)
 
   [[images/repo/cookbook/atomiceditor_ts_setup.png]]
 
