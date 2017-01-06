@@ -3,7 +3,7 @@
 ### Getting Started
 
 This is the place for you if you're just getting into Atomic and need a little boost to get going.<br/>
-We have put together a list of all the pages on this wiki that is geared towards the newbeginner - check it out below.
+We have put together a list of all the pages on this wiki that is geared towards new Atomic users - check it out below.
 
 ---
 
