@@ -2,11 +2,17 @@
 
 ### Quick and Easy Way:
 
+- [Building on Windows](#windows)
+- [Building on macOS](#macOS)
+- [Building on Linux](#linux)  
+- [Optional Build Flags](#atomic-editor-build-flags-advanced)  <sup>Advanced</sup>
+- [Building with an IDE](#building-with-an-ide)  <sup>Advanced</sup>
+
 ---
 
 #### Windows
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
-1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and when using VS2015 have CMake on your PATH. <br/>
+1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and when using VS2015 have CMake on your PATH.
 2) Clone the AtomicGameEngine repository recursively:
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
@@ -15,21 +21,20 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
 Build_AtomicEditor.bat
 ```
-If you're using Visual Studio 2017, use the ``--vs2017`` flag at the end of the command.
-> You can add flags to this command - read more about that [here](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux#flags) <br/>
+If you have both VS2015 and VS2017 installed, use the ```--vs2017``` flag to select VS2017.
 
-4) Your build of the AtomicEditor will be built in Artifacts/AtomicEditor.
+4) Your build of the Atomic Editor will be built in Artifacts/AtomicEditor.
 
 ---
 
-#### Mac
+#### macOS
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/macIcon.png" height="40" hspace="8" vspace="0">
 1) Install XCode and CMake, making sure CMake is on your path  
 2) Clone the AtomicGameEngine repository recursively:  
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
-3) Open a shell and change directory (`cd`) to the root repository. <br/> 
+3) Open a shell and change directory (`cd`) to the root repository.
 4) Build the Atomic Game Engine using 
 ```
 ./Build_AtomicEditor.sh
@@ -96,4 +101,4 @@ For example, if you want to build the engine without examples, use:
 
 Please see [https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug](https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug)
 
-**Please note:** Building from source code is intended for users who need to customize the C++ runtime and editor.  For most users, we recommend the **binary releases** available for [download](http://atomicgameengine.com/download) on the Atomic Game Engine website.
+**Please note:** Building from source code is intended for users who need to customize C++ code.  For most users, we recommend the **binary releases** available for [download](http://atomicgameengine.com/#download-the-atomic-editor) on the official Atomic Game Engine website.
