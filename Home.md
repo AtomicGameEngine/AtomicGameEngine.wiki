@@ -1,7 +1,7 @@
 [[images/repo/homeHeader.png]]
 ### Atomic Game Engine Wiki
 
-[**Setting up the Atomic Editor**](Setting-up-the-Atomic-Editor) - How to download and setup the Atomic Editor for your platform.
+[**Setting up the Atomic Editor**](Setting-up-the-Atomic-Editor) - How to setup the Atomic Editor for your platform.
 
 [**Getting Started with Atomic**](Getting-Started) - A list of pages geared towards new Atomic users.
 
