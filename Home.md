@@ -1,16 +1,15 @@
 [[images/repo/homeHeader.png]]
 ### Atomic Game Engine Wiki
 
-[**Getting Started with Atomic**](Getting-Started)  
-A list of pages geared towards new Atomic users.
+[**Setting up the Atomic Editor**](Setting-up-the-Atomic-Editor) - How to download and setup the Atomic Editor for your platform.
 
-[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index)<br/>
-A categorized list of all the pages within the Wiki.
+[**Getting Started with Atomic**](Getting-Started) - A list of pages geared towards new Atomic users.
 
-[**Atomic Cookbook**](Atomic-Cookbook)
+[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index) - A categorized list of all the pages within the Wiki.
 
-[**Atomic FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)<br/>
-Got any issues? Check to see if your question has been answered already.
+[**Atomic Cookbook**](Atomic-Cookbook) - Recipes for getting things done with Atomic 
+
+[**Atomic FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ) - Have questions? Check to see if your question has been answered already.
 
 ### Additional Resources
 
