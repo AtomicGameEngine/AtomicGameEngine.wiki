@@ -37,7 +37,7 @@ After this, you can install all the packages you need:
 
 <img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Once package manager dependencies are installed, building Atomic is a one line command: ```Build_AtomicEditor.sh```
 
-Please follow these [build instructions](Building-Atomic---The-Quick-and-Easy-Way#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder
+Please follow these [instructions](Building-Atomic---The-Quick-and-Easy-Way#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder
 
 **3) Getting Started with the Atomic Game Engine** 
 
