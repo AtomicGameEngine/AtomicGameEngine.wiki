@@ -1,3 +1,5 @@
+### Introduction
+
 The Atomic Editor application is a UI and script extension of the native ToolCore library.  The editor is primarily extended with TypeScript which is located under Script/AtomicEditor in the repository.
 
 This is a recipe for setting up a basic TypeScript environment for working on the Atomic Editor (not projects).  The method described uses VSCode. It is also possible to use Atom with the TypeScript plugin. 
