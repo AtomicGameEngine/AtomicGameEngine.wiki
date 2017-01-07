@@ -1,6 +1,6 @@
-![](images/repo/Getting_Started/the-atomic-editor/header.png)
-
 Back to [Getting Started](Getting-Started)
+
+![](images/repo/Getting_Started/the-atomic-editor/header.png)
 
 ### Introduction
 
