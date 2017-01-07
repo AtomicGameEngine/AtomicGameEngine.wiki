@@ -1,9 +1,6 @@
 Back to [Getting Started](Getting-Started)
 
 ![](images/repo/Getting_Started/the-atomic-editor/header.png)
-
-# The Atomic Editor
-
 ### Introduction
 
 The Atomic Editor is one of the core features of the Atomic Game Engine, and is a visual interface that can be used to edit your project and to get a visual view of what you're working on. The editor is included with all installations of the Atomic Game Engine, and is typically where you spend most of your time.
