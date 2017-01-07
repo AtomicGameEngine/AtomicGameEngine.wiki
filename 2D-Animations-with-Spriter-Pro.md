@@ -1,3 +1,5 @@
+Back to [Getting Started](Getting-Started)
+
 ![](images/repo/Getting_Started/2d-animations-with-spriter-pro/header.png)
 
 ### 2D Animations with Spriter Pro
