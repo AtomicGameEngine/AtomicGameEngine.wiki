@@ -20,7 +20,7 @@ Got any issues? Check to see if your question has been answered already.
 <a href="https://gitter.im/AtomicGameEngine/AtomicGameEngine/" target="_blank">![](http://atomicgameengine.com/images/community/Community_Chat.png)</a>
 <a href="http://atomicgameengine.com/blog/" target="_blank">![](http://atomicgameengine.com/images/community/Community_Blog.png)</a>
 
-#### Documentation
+#### API References
 
 <a href="http://docs.atomicgameengine.com/api/modules/atomic.html" target="_blank">![](http://atomicgameengine.com/images/community/Documentation_JSTS.png)</a>
 <a href="http://docs.atomicgameengine.com/csharp/AtomicEngine/" target="_blank">![](http://atomicgameengine.com/images/community/Documentation_CSharp.png)</a>
