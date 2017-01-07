@@ -1,3 +1,5 @@
+Back to [Getting Started](Getting-Started)
+
 ![](images/repo/Getting_Started/heightmaps/header.png)
 
 # Heightmaps
