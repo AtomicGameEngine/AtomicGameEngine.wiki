@@ -31,11 +31,13 @@ After this, you can install all the packages you need:
 
     # sudo apt-get install referenceassemblies-pcl mono-devel mono-complete monodevelop
 
-**2) Building the Atomic Game Engine** 
+**2) Building the Atomic Editor** 
 
-<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Building Atomic on Linux is a one line command: ```Build_AtomicEditor.sh``` (once dependencies are installed).  Please follow these [build instructions](Building-Atomic---The-Quick-and-Easy-Way#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder
+<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Once package manager dependencies are installed, building Atomic is a one line command: ```Build_AtomicEditor.sh```
 
-**3) Getting Started with Atomic 
+Please follow these [build instructions](Building-Atomic---The-Quick-and-Easy-Way#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder
+
+**3) Getting Started with the Atomic Game Engine** 
 
 Please see these [getting started topics](Getting-Started) for some help getting started.  If you are having any issues, including build issues, please visit Atomic's [dedicated Linux community support forum](https://discourse.atomicgameengine.com/c/atomic-community-support/linux) 
 
