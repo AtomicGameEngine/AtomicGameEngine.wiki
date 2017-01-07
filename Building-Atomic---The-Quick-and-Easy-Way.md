@@ -66,6 +66,32 @@ sh Build_AtomicEditor.sh
 ```  
 4) The AtomicEditor executable will be built in Artifacts/AtomicEditor  
 
+### Atomic Editor Build Flags (Advanced)
+
+The following build flags are supported by the ```Build_AtomicEditor(.sh/.bat)``` commands:
+
+| Flag               | Description                                             |
+| ------------------ | --------------------------------------------------------|
+| `--help`           | Displays all these flags                                |
+| `--with-android`   | Build with Android platform support                     |
+| `--with-ios`       | Build with iOS platform support                         | 
+| `--with-web`       | Build with web platform support                         |
+| `--opengl`         | Enable OpenGL renderer (if on Windows)                  |
+| `--d3d11`          | Enable DirectX 11 renderer (if on Windows)              |
+| `--debug`          | Build debug version of the editor and associated platform runtimes |
+| `--noclean`        | Do not clean before building, useful during development |
+| `--nonet`          | Build without AtomicNET C# scripting support            |
+| `--with-docs`      | Build and install API documents into the editor (requires npm on path) |
+| `--noexamples`    | Don't include examples with editor                      |
+| `--task=name`     | Build the specified task (for development)              |
+| `--package`          | Packages the editor to Artifacts/Dist                   |
+
+> The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
+
+For example, if you want to build the engine without examples, use:
+
+    sh Build_AtomicEditor.sh --noexamples
+
 ### Building with an IDE
 
 Please see [https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug](https://qa.atomicgameengine.com/28/how-to-build-from-source-in-debug)
