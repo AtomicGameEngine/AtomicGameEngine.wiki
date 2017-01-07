@@ -4,9 +4,9 @@
 Title             | Description                       |
 ------------------| --------------------------------- |
 [**Setting up the Atomic Editor**](Setting-up-the-Atomic-Editor) | How to setup the Atomic Editor for your platform |
-[**Getting Started with Atomic**](Getting-Started) | A list of pages geared towards new Atomic users |
+[**Getting Started**](Getting-Started) | A list of pages geared towards new Atomic users |
 [**I want to help make Atomic better**](I-want-to-help-make-Atomic-better) | Information on contributing code, art, documentation, examples, or anything else |
-[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index) | A categorized list of all the pages within the Wiki |
+[**Full Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index) | A categorized list of all the pages within the Wiki |
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**Atomic FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ) | Have questions? Check to see if your question has been answered already |
 
