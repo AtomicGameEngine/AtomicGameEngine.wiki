@@ -5,7 +5,7 @@ The Atomic Game Engine can also be installed on Linux. For JavaScript and TypeSc
 
 > If you want to skip installing MonoDevelop and build the engine without C# support, you can skip this first step.
 
-**1) Installing MonoDevelop** <br/> <br/>
+**1) Installing MonoDevelop (Optional)** <br/> <br/>
 <img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/monoDevelopLogo.png" height="50" hspace="10" vspace="3">Before you can start building the engine itself, you will need to install MonoDevelop. Start by adding the Mono Project GPG signing key and the package repository to your system:
 
     # sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
