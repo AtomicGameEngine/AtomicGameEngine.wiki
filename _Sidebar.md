@@ -1,10 +1,8 @@
-<img align="left" src="http://www.clker.com/cliparts/b/4/5/9/12236111601800075995dynnamitt_home.svg.thumb.png" height="18" vspace="2" hspace="2"><u>**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**</u>
+<img align="left" src="images/repo/home.png" height="18" vspace="2" hspace="2"><u>**[Home](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki)**</u>
 
-[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index)<br/>
-A categorized list of all the pages within the Wiki.
+[**The Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index)
 
-[**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)<br/>
-Here's a list of pages geared towards the new Atomic user.
+[**Getting Started with Atomic**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Getting-Started)
 
 [**Frequently asked questions**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
 
