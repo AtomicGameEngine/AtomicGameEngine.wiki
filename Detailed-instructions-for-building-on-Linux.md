@@ -1,11 +1,13 @@
 ![](images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/header.png)
 
-**Introduction** <br/>
-The Atomic Game Engine can also be installed on Linux. For JavaScript and TypeScript, the built-in [Monaco](https://github.com/Microsoft/monaco-editor) editor can be used, and bundled with [MonoDevelop](https://github.com/mono/monodevelop), C# can be utilized as well. These instructions are for Debian-based distributions.
+**Introduction**
 
-> If you want to skip installing MonoDevelop and build the engine without C# support, you can skip this first step.
+The Atomic Game Engine can be built on Linux for development in JavaScript/TypeScript, C++, and optionally C#. For JavaScript and TypeScript, the built-in [Monaco](https://github.com/Microsoft/monaco-editor) editor can be used as well as [external editors](Using-TypeScript-with-External-Editors). C# support requires Mono and MonoDevelop to be installed.
 
-**1) Installing MonoDevelop (Optional)**  
+**1) Installing Mono & MonoDevelop (Optional for C# Support)**
+
+If you need C# support, Mono and MonoDevelop must be installed before building the engine as this process also generates the managed AtomicNET assemblies and native runtime.  *You can skip to step 2 if you are only interested in C++/JS/TS development or what to install Mono at a later time.*
+
 <img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/monoDevelopLogo.png" height="50" hspace="10" vspace="3">Before you can start building the engine itself, you will need to install MonoDevelop. Start by adding the Mono Project GPG signing key and the package repository to your system:
 
     # sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
@@ -29,47 +31,11 @@ After this, you can install all the packages you need:
 
     # sudo apt-get install referenceassemblies-pcl mono-devel mono-complete monodevelop
 
-**2) Installing the Atomic Game Engine** <br/> <br/>
-<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Now it's time to start building the engine itself.
-The process lies within cloning the repository via git, running the build command, and voila - there you have it. So let's get to it:
+**2) Building the Atomic Game Engine** 
 
-Start by cloning the AtomicGameEngine repository recursively via git (you may need to install git with `sudo apt-get install git` first):
+<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Building Atomic on Linux is a one line build command: ```Build_AtomicEditor.sh``` (once dependencies are installed).  Please follow these [build instructions](Building-Atomic---The-Quick-and-Easy-Way#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder
 
-    # git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine /home/YOUR_USER/SPECIFY_LOCATION
+**3) Getting Started with Atomic 
 
-If you do not specify a location, it will automatically get pulled down to /home/AtomicGameEngine. 
-When it has finished cloning the repository, change directory to where it has been cloned to - e.g.:
+Please see these [getting started topics](Getting-Started) for some help getting started.  If you are having any issues, including build issues, please visit Atomic's [dedicated Linux community support forum](https://discourse.atomicgameengine.com/c/atomic-community-support/linux) 
 
-    cd /home/YOUR_USER/Documents/AtomicGameEngine
-
-Now, we can run the build script which is called "Build_AtomicEditor.sh":
-
-    sh Build_AtomicEditor.sh
-
-You can add flags to this command according to your needs:
-
-## Flags
-
-| Flag               | Description                                             |
-| ------------------ | --------------------------------------------------------|
-| `--help`           | Displays all these flags                                |
-| `--with-android`   | Build with Android platform support                     |
-| `--with-ios`       | Build with iOS platform support                         | 
-| `--with-web`       | Build with web platform support                         |
-| `--opengl`         | Enable OpenGL renderer (if on Windows)                  |
-| `--d3d11`          | Enable DirectX 11 renderer (if on Windows)              |
-| `--debug`          | Build debug version of the editor and associated platform runtimes |
-| `--noclean`        | Do not clean before building, useful during development |
-| `--nonet`          | Build without AtomicNET C# scripting support            |
-| `--with-docs`      | Build and install API documents into the editor (requires npm on path) |
-| `--noexamples`    | Don't include examples with editor                      |
-| `--task=name`     | Build the specified task (for development)              |
-| `--package`          | Packages the editor to Artifacts/Dist                   |
-
-> The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
-
-For example, if you want to build the engine without examples, use:
-
-    sh Build_AtomicEditor.sh --noexamples
-
-When it has finished building, navigate to the installation directory - the Atomic Editor is inside /Artifacts/AtomicEditor.
