@@ -1,6 +1,6 @@
-# Setting up the Atomic Editor
-
 ![](images/repo/Getting_Started/the-atomic-editor/header.png)
+
+Back to [Getting Started](Getting-Started)
 
 ### Introduction
 
