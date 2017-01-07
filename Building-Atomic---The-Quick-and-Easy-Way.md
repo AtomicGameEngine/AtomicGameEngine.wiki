@@ -3,7 +3,7 @@
 ### Quick and Easy Way:
 
 - [Building on Windows](#windows)
-- [Building on macOS](#macOS)
+- [Building on macOS](#macos)
 - [Building on Linux](#linux)  
 - [Optional Build Flags](#atomic-editor-build-flags-advanced)  <sup>Advanced</sup>
 - [Building with an IDE](#building-with-an-ide)  <sup>Advanced</sup>
