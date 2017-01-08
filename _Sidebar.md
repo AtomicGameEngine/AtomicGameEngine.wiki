@@ -8,6 +8,8 @@
 
 [**Full Topic Index**](Atomic-Wiki-Index)
 
+---
+
 #### Getting Help
 
 [**Community Support Forum**](https://discourse.atomicgameengine.com/)
