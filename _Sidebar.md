@@ -14,6 +14,10 @@
 
 [**Atomic Chat**](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
 
+#### How to Help
+
+[Help make Atomic Better](How-to-help-make-Atomic-better)
+
 ---
 
 <div align="center">
