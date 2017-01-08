@@ -10,6 +10,14 @@
 
 ---
 
+#### Getting Help
+
+[**Support Forums**](https://discourse.atomicgameengine.com/)
+
+[**Atomic Chat**](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
+
+---
+
 <div align="center">
 <a href="https://discourse.atomicgameengine.com/"><img src="https://avatars1.githubusercontent.com/u/3220138?v=3&s=400" height="20" hspace="5" align="center"></a>
 <a href="https://www.facebook.com/groups/AtomicGameEngine"><img src="http://image.flaticon.com/icons/svg/187/187189.svg" height="20" hspace="5" align="center"></a>
