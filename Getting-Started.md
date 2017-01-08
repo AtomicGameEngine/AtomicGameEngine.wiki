@@ -11,7 +11,7 @@ Title             | Description                       |
 ------------------| --------------------------------- |
 [Setting up the Atomic Editor](Setting-up-the-Atomic-Editor) | How to setup the Atomic Editor for your platform |
 [Atomic Editor Overview] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/The-Atomic-Editor) | An overview of the Atomic Editor |
-[Hotkeys] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Hotkeys) | Atomic Editor hotkeys  |
+[Hotkeys] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Hotkeys) | Scene editor hotkeys  |
 [Project Structure] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Project-Structure) | We take a look at how a project is structured and what every folder contains |
 [Nodes] (https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Node) | Explains what nodes are  |
 [Components] (components) | Explains what components are, how to add & modify them |
