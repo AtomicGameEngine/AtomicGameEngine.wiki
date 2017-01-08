@@ -10,7 +10,7 @@
 
 #### Getting Help
 
-[**Support Forums**](https://discourse.atomicgameengine.com/)
+[**Community Support Forum**](https://discourse.atomicgameengine.com/)
 
 [**Atomic Chat**](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
 
