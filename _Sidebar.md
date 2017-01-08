@@ -16,7 +16,7 @@
 
 #### How to Help
 
-[Help make Atomic Better](How-to-help-make-Atomic-better)
+[**Help make Atomic Better**](How-to-help-make-Atomic-better)
 
 ---
 
