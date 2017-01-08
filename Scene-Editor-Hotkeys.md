@@ -4,8 +4,8 @@ Hotkey             | Description                       |
 ------------------| --------------------------------- |
 W, A, S, D + RMB | Move the camera forward, back, left, right (*scroll mouse wheel to adjust speed*) |
 Q, E + RMB | Move the camera up, down (*scroll mouse wheel to adjust speed*) |
-Right mouse drag | Rotate camera |
-F | Frame selection |
+Right mouse drag | Rotate Camera |
+F | Frame Selection |
 Alt + Left mouse drag | Orbit Selection |
 Alt + Mouse wheel | Zoom camera at mouse position |
 W | Translate Gizmo |
