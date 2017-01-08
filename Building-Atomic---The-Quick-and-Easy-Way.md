@@ -80,7 +80,7 @@ The following build flags are supported by the ```Build_AtomicEditor(.sh/.bat)``
 | `--help`           | Displays all these flags                                |
 | `--with-android`   | Build with Android platform support                     |
 | `--with-ios`       | Build with iOS platform support                         | 
-| `--with-web`       | Build with web platform support                         |
+| `--with-web`       | Build with WebGL platform support                         |
 | `--opengl`         | Enable OpenGL renderer (if on Windows)                  |
 | `--d3d11`          | Enable DirectX 11 renderer (if on Windows)              |
 | `--debug`          | Build debug version of the editor and associated platform runtimes |
@@ -91,11 +91,17 @@ The following build flags are supported by the ```Build_AtomicEditor(.sh/.bat)``
 | `--task=name`     | Build the specified task (for development)              |
 | `--package`          | Packages the editor to Artifacts/Dist                   |
 
-> The `--nonet` flag will automatically be applied if MonoDevelop isn't installed by this point
+> The `--nonet` flag will automatically be applied if Visual Studio or mono isn't installed on the system
 
-For example, if you want to build the engine without examples, use:
+For example, if you want to build the editor without including examples, run the following from your root local source tree:
 
-    sh Build_AtomicEditor.sh --noexamples
+**Windows**
+
+    Build_AtomicEditor.bat --noexamples
+
+**macOS/Linux**
+
+    ./Build_AtomicEditor.sh --noexamples
 
 ### Building with an IDE
 
