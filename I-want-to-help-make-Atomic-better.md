@@ -8,13 +8,13 @@ Atomic is also a lot of work :)
 <img align="right" src="https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/repo/atomic/wecandoit.jpg" />
 - Let others know about the Atomic Game Engine!
 
-- Answering questions and providing feedback in the [Atomic Community Support forums](https://discourse.atomicgameengine.com/c/atomic-community-support) and [Atomic Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
+- Answer questions and providing feedback in the [Atomic Community Support forums](https://discourse.atomicgameengine.com/c/atomic-community-support) and [Atomic Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
 
-- Maintaining current and writing new [Atomic Wiki](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki) documentation articles
+- Help maintain current and write new [Atomic Wiki](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki) documentation articles
 
-- Helping with issues marked **```unassigned: help wanted```** in the [current build milestone](https://github.com/AtomicGameEngine/AtomicGameEngine/milestones)
+- Help with issues marked **```unassigned: help wanted```** in the [current build milestone](https://github.com/AtomicGameEngine/AtomicGameEngine/milestones)
 
-- Informing us of other ways to help that should be added here :)
+- Inform us of other ways to help that should be added here :)
 
 #### Business Inquiries
 
