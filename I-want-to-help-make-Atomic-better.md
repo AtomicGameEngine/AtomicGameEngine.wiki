@@ -3,9 +3,8 @@
 The Atomic Game Engine is powerful 2D/3D technology developed by industry veterans and contributors from around the world.  It is being used in production environments and runs on Windows, macOS, Android, iOS, Linux, and WebGL.
 
 Atomic is also a lot of work :)
-
-### How to Help
 <img align="right" src="https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/repo/atomic/wecandoit.jpg" />
+### How to Help
 - Let others know about the Atomic Game Engine!
 
 - Answer questions and providing feedback in the [Atomic Community Support forums](https://discourse.atomicgameengine.com/c/atomic-community-support) and [Atomic Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
