@@ -34,7 +34,7 @@ If you have both VS2015 and VS2017 installed, use the ```--vs2017``` flag to sel
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
-3) Open a shell and change directory (`cd`) to the root repository.
+3) Open a shell and change directory (`cd`) to the root repository.<br/>
 4) Build the Atomic Game Engine using 
 ```
 ./Build_AtomicEditor.sh
