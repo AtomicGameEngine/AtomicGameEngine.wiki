@@ -18,7 +18,7 @@ To clone the repository, use this command: <br/>
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
-## Setting up a development build with Visual Studio 2015/2017 on Windows
+## Setting up a development build with Visual Studio
 
 **Install Visual Studio**
 
@@ -49,7 +49,9 @@ Visual Studio should now start debugging the engine. Once the breakpoint has bee
 You can also debug an Atomic project by launching the editor in player mode. To do so, navigate to the project properties and add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsAddArgument.png" vspace="10">
 
-## Setting up a development build with QTCreator [Linux & macOS]
+## Setting up a development build with QtCreator
+
+These instructions can be used to setup a development build on macOS and Linux.
 
 **Install QtCreator**  
 First, you need to download and install QTCreator. You can get it @ [https://www.qt.io/download/](https://www.qt.io/download/). <br/> You may install it without a runtime, since it won't be necessary in this case.
