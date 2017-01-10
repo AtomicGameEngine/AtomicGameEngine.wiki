@@ -20,13 +20,13 @@ Most pages on the wiki start off with a graphical banner that represents the art
 [Download as `.png`](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/wikiHeaderTemplate.png) (standard PNG)
 
 ## Start writing!
-**Title and description** <br/>
+**Title and description**
 Before getting into the nitty-gritty details, take a minute to describe what you're trying to demonstrate. Start off with a title that describes your article in one sentence. After that, take some time to quickly go over what the reader is going to learn when reading your article.
 
-**Get into details** <br/>
+**Get into details**  
 Time to let it all out! We can't help you much here, other than - keep the language simple and clean, use correct grammar when possible and describe all the little details. 
 
-**Inserting links** <br/>
+###Inserting links
 You can refer to all pages on the world wide web - but if you just want to link to another wiki article here, you can use: "`[insert text](Building-Atomic---The-Quick-and-Easy-Way)`" - and this would be the result: [insert text](Building-Atomic---The-Quick-and-Easy-Way).
 
 To figure out what to write inside the parentheses, check out the omnibar in your browser:
