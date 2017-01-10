@@ -8,9 +8,9 @@ If you're primarily interested in trying out or testing the latest features, ple
 
 **Jump to:** 
 
-- [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio)
+- [**Visual Studio on Windows**](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio)
 
-- [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator)
+- [**QtCreator on Linux and macOS**](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator)
 
 - **XCode** - It is possible to use XCode, though a guide needs to be written. Hint: ```./CMake_XCode.sh``` in the root of the repository with XCode and CMake installed and then open the generated project    
 
