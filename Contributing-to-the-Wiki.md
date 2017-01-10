@@ -23,7 +23,8 @@ Most pages on the wiki start off with a graphical banner that represents the art
 **Title and description**  
 Before getting into the nitty-gritty details, take a minute to describe what you're trying to demonstrate. Start off with a title that describes your article in one sentence. After that, take some time to quickly go over what the reader is going to learn when reading your article.
 
-**Get into details**  
+**Get into details**
+ 
 Time to let it all out! We can't help you much here, other than - keep the language simple and clean, use correct grammar when possible and describe all the little details. 
 
 ###Inserting links
