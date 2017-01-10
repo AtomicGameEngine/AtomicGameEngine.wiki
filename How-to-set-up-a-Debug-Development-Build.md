@@ -5,8 +5,9 @@
 If you're keen on it, you can build the Atomic Game Engine for yourself. <br/>
 A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects. <br/>
 
-**Jump to:** [QtCreator on Linux and macOS](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-) <br/>
-**Jump to:** [Visual Studio on Windows](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
+**Jump to:** [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-)
+
+**Jump to:** [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
 
 ## Clone the repository (for all platforms) <br/>
 
@@ -17,19 +18,19 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
 
 ## Setting up a development build with QTCreator [Linux & macOS] <br/>
-**Install QTCreator** <br/>
+**Install QtCreator** <br/>
 First, you need to download and install QTCreator. You can get it @ [https://www.qt.io/download/](https://www.qt.io/download/). <br/> You may install it without a runtime, since it won't be necessary in this case.
 
 **Configure the project** <br/>
-Open QTCreator and select `File > Open File or Project`. <br/>
+Open QtCreator and select `File > Open File or Project`. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtOpenProject.png" vspace="10"> <br/>
 Navigate to the root of the repository you just pulled down, and open `CMakeLists.txt`. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtSelectCMakeLists.png" vspace="10"> <br/>
 At this point, leave everything as-is and click `Configure Project`. <br/>
-Wait until QT is finished setting up the project for you. Now, in order to speed up compilation time, navigate to `Project > Build Steps` and add the `-j4` argument. <br/>
+Wait until QtCreator is finished setting up the project for you. Now, in order to speed up compilation time, navigate to `Project > Build Steps` and add the `-j4` argument. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtAddArgument.gif" vspace="10"> <br/>
 **Start debugging** <br/>
-Select `Debug` and choose `Atomic Editor` in the lower left of QTCreator. <br/>
+Select `Debug` and choose `Atomic Editor` in the lower left of QtCreator. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtDebugMode.png" vspace="10"> <br/>
 Build the project by navigating to `Build > Build All` or using `CMD`/`CTRL + SHIFT + B`.
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtBuild.png" vspace="10"> <br/>
