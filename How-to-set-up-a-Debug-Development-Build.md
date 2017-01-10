@@ -2,7 +2,7 @@
 
 # Introduction
 
-Atomic development builds can be used to work on the Atomic Game Engine itself as well as debug Atomic projects.
+Atomic development builds can be used to work on the Atomic Game Engine itself as well as debug Atomic C++ projects.
 
 If you're primarily interested in trying out or testing the latest features, please see [Building Atomic The Quick and Easy Way](Building-Atomic---The-Quick-and-Easy-Way) for a simpler method to compiling the engine.
 
