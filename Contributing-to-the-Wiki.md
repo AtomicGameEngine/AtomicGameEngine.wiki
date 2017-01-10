@@ -34,7 +34,7 @@ To figure out what to write inside the parentheses, check out the omnibar in you
 
 <img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/contributing-to-the-wiki/omnibar.png">
 
-**Inserting pictures** <br/>
+#### Inserting pictures
 To make everyone happy, we would much prefer if pictures are stored in our wiki repository instead of linking to them externally. You can pull down the repository by using:
 ```
 git clone https://github.com/AtomicGameEngine/AtomicGameEngine.wiki.git
