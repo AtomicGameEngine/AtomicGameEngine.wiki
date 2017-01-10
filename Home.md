@@ -10,7 +10,7 @@ Title             | Description                       |
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**Atomic FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ) | Have questions? Check to see if your question has been answered already |
 [**Full Topic Index**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Atomic-Wiki-Index) | A categorized list of topics within the Wiki |
-
+[**Contributing to the Wiki**](Contributing-to-the-Wiki) | Instructions for contributing to the Wiki |
 ### Additional Resources
 
 #### Community
