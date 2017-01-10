@@ -18,7 +18,7 @@ Most pages on the wiki start off with a graphical banner that represents the art
 
 [Download as `.png`](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/wikiHeaderTemplate.png) (standard PNG)
 
-####Start writing!
+###Start writing!
 **Title and description**  
 Before getting into the nitty-gritty details, take a minute to describe what you're trying to demonstrate. Start off with a title that describes your article in one sentence. After that, take some time to quickly go over what the reader is going to learn when reading your article.
 
