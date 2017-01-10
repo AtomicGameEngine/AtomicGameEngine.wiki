@@ -63,9 +63,10 @@ You can also debug an Atomic project by launching the editor in player mode. To 
 These instructions can be used to setup a development build on macOS and Linux.
 
 **Install QtCreator**  
-First, you need to download and install QTCreator. You can get it @ [https://www.qt.io/download/](https://www.qt.io/download/). <br/> You may install it without a runtime, since it won't be necessary in this case.
+First, install QtCreator, which can be downloaded from [https://www.qt.io/download/](https://www.qt.io/download/). (You may install it without a runtime, since it won't be necessary in this case)
 
-**Configure the project** <br/>
+**Configure the project**
+
 Open QtCreator and select `File > Open File or Project`. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtOpenProject.png" vspace="10"> <br/>
 Navigate to the root of the repository you just pulled down, and open `CMakeLists.txt`. <br/>
