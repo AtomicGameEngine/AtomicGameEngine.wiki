@@ -5,7 +5,7 @@
 If you're keen on it, you can build the Atomic Game Engine for yourself. <br/>
 A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects. <br/>
 
-**Jump to:** [QTCreator on Linux and macOS](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-) <br/>
+**Jump to:** [QtCreator on Linux and macOS](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-) <br/>
 **Jump to:** [Visual Studio on Windows](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
 
 ## Clone the repository (for all platforms) <br/>
