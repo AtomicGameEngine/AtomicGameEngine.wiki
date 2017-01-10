@@ -22,8 +22,7 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 
 **Install Visual Studio**
 
-You may either install Visual Studio 2015 or 2017 - they can both be downloaded @ [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install a C++ compiler as well.  
-Additionally, you also need to download and install CMake which can be downloaded @ [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
+You may either install Visual Studio 2015 or 2017 - they can both be downloaded from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install the C++ compiler as well.  For VS2015, you also need CMake installed which can be downloaded from [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
 
 **Configure the project**  
 Open `cmd` and change directory to the root of the repository you just pulled down:
