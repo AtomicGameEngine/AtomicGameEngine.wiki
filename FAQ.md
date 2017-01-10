@@ -7,5 +7,4 @@ TO-DO: Proper numbering system. Automatic index with links (anchors).
 ---
 
 ### I'm stuck. Where can I get help?
-If you've got any problems or questions about the Atomic Game Engine, please visit our [Discourse](https://discourse.atomicgameengine.com/). There, the whole community can see your question and will hopefully be able to help you out.<br/>
-If you need to get ahold of the developers, they can usuaully be caught on the [gitter chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine).
+If you've got any problems or questions, please visit the **[Atomic Community Support Forum]**(https://discourse.atomicgameengine.com/). There, the whole community can see your question and will hopefully be able to help you out. We also have an **[Atomic Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine)** channel with many helpful folks (and a surprising number of 🐫 emoji!)
