@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/homeHeader.png)
+![](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/indexHeader.png)
 
 # The Index
 
