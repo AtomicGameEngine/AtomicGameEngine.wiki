@@ -18,7 +18,7 @@ If you're primarily interested in trying out or testing the latest features, ple
 
 ## Clone the repository (for all platforms)
 
-Before we can build the engine, we need to clone the [repository](https://github.com/AtomicGameEngine/AtomicGameEngine) recursively. To do this, you must have `git` installed.  To clone the repository, use this command:
+Before we can build the engine, we need to clone the repository recursively. To do this, you must have `git` installed.  To clone the repository, use this command:
  
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
