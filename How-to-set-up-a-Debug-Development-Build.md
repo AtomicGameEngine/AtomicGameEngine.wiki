@@ -5,11 +5,13 @@
 If you're keen on it, you can build the Atomic Game Engine for yourself. <br/>
 A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects. <br/>
 
-**Jump to:** [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-)
+**Jump to:** 
 
-**Jump to:** [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
+- [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-)
 
-## Clone the repository (for all platforms) <br/>
+- [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
+
+## Clone the repository (for all platforms)
 
 Before we can build the engine, we need to clone the [repository](https://github.com/AtomicGameEngine/AtomicGameEngine) recursively. To do this, you must have `git` installed. <br/>
 To clone the repository, use this command: <br/>
@@ -17,8 +19,9 @@ To clone the repository, use this command: <br/>
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
 
-## Setting up a development build with QTCreator [Linux & macOS] <br/>
-**Install QtCreator** <br/>
+## Setting up a development build with QTCreator [Linux & macOS]
+
+**Install QtCreator**  
 First, you need to download and install QTCreator. You can get it @ [https://www.qt.io/download/](https://www.qt.io/download/). <br/> You may install it without a runtime, since it won't be necessary in this case.
 
 **Configure the project** <br/>
