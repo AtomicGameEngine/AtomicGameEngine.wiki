@@ -55,8 +55,13 @@ Now, you can start debugging the project by navigating to `Debug > Start Debuggi
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsRunDebug.png" vspace="10">  
 Visual Studio should now start debugging the engine. Once the breakpoint has been hit, you'll be able to inspect variables and view the callstack.  
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsVariablesCallstack.png" vspace="10">  
+
+**Debugging an Atomic Project**
+
 You can also debug an Atomic project by launching the editor in player mode. To do so, navigate to the project properties and add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsAddArgument.png" vspace="10">
+
+---
 
 ## Setting up a development build with QtCreator
 
@@ -84,7 +89,10 @@ Navigate to whatever file you'd like to debug and create a *breakpoint* by click
 Finally, you can start debugging the engine by navigating to `Debug > Start Debugging` or using `F5`. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtStartDebugging.png" vspace="10"> <br/>
 QTCreator should start debugging for you, and once the breakpoint has been hit, you will be able to inspect variables and view the callstack. <br/>
-<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtVariablesCallstack.png" vspace="10"> <br/>
+<img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtVariablesCallstack.png" vspace="10">
+
+**Debugging an Atomic Project**
+
 You can also debug an Atomic project by launching the editor in player mode. To do so, select the `Project` tab on the left and under the `Run` settings, add the `--player` and `--project` flag followed by the absolute path to your project. Ensure that you have loaded the project at least once into the editor first, to generate the cache. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/qtRunSettings.png" vspace="10"> <br/>
 
