@@ -1,15 +1,20 @@
 ![](images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/header.png)
 
-# Debug Development Builds
+# Introduction
 
-If you're keen on it, you can build the Atomic Game Engine for yourself. <br/>
-A development build pulls resources from the source tree, which is convenient when working on the Atomic Editor.  Development builds can also be used to debug Atomic projects. <br/>
+Atomic development builds can also be used to work on the Atomic Game Engine itself as well as debug Atomic projects.
+
+If you're primarily interested in trying out or testing the latest features, please see [Building Atomic The Quick and Easy Way](Building-Atomic---The-Quick-and-Easy-Way) for a simpler method to compiling the engine binaries.
 
 **Jump to:** 
 
 - [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio)
 
 - [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator)
+
+- **XCode** - It is possible to use **XCode**, though a guide needs to be written. Hint: ```./CMake_XCode.sh``` in the root of the repository with XCode and CMake installed and then open the generated XCode project    
+
+---
 
 ## Clone the repository (for all platforms)
 
@@ -22,7 +27,11 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 
 **Install Visual Studio**
 
-You may either install Visual Studio 2015 or 2017 - they can both be downloaded from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install the C++ compiler as well.  For VS2015, you also need CMake installed which can be downloaded from [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
+You may either install Visual Studio 2015 or 2017 - they can both be downloaded from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/).   
+
+- Make sure to install the C++ compiler and optionally the C# tools and Xamarin for mobile development
+
+- For VS2015, you also need CMake installed which can be downloaded from [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`
 
 **Configure the project**
 
