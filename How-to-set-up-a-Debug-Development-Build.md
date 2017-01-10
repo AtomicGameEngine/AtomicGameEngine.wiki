@@ -7,9 +7,9 @@ A development build pulls resources from the source tree, which is convenient wh
 
 **Jump to:** 
 
-- [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio-20152017-on-windows-)
+- [Visual Studio on Windows](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-visual-studio)
 
-- [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator-linux--macos-)
+- [QtCreator on Linux and macOS](How-to-set-up-a-Debug-Development-Build#setting-up-a-development-build-with-qtcreator)
 
 ## Clone the repository (for all platforms)
 
