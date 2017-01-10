@@ -13,8 +13,8 @@ A development build pulls resources from the source tree, which is convenient wh
 
 ## Clone the repository (for all platforms)
 
-Before we can build the engine, we need to clone the [repository](https://github.com/AtomicGameEngine/AtomicGameEngine) recursively. To do this, you must have `git` installed. <br/>
-To clone the repository, use this command: <br/>
+Before we can build the engine, we need to clone the [repository](https://github.com/AtomicGameEngine/AtomicGameEngine) recursively. To do this, you must have `git` installed.  To clone the repository, use this command:
+ 
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 ```
@@ -24,7 +24,8 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 
 You may either install Visual Studio 2015 or 2017 - they can both be downloaded from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/). In the installer, make sure to install the C++ compiler as well.  For VS2015, you also need CMake installed which can be downloaded from [https://cmake.org/download/](https://cmake.org/download/). In the installer, make sure you allow it to add itself to `PATH`. <br/>
 
-**Configure the project**  
+**Configure the project**
+
 Open `cmd` and change directory to the root of the repository you just pulled down:
 ```
 cd C:\Users\User\path_to_repository
