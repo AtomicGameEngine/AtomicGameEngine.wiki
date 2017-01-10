@@ -1,8 +1,7 @@
 ![](images/repo/contributing-to-the-wiki/contributingHeader.png)
 
 ## Instructions for contributing to the Atomic Wiki
-Got something you want to tell the rest of the community? Well, there's no better place to do it than on the wiki -
- and thankfully, the wiki is open and you're very welcome to share what's on your mind.
+This wiki is *the* place to document all things Atomic.  If you would like to contribute a documentation topic, please look over the instructions below.  Existing article markdown is a good source, especially if you see a particular layout you like on an existing page... alright, let's get to it, read on!
 
 **Text formatting** <br/>
 GitHub wikis, like this one, use `markdown` to format text. When writing articles, you're going to have to use it - you can read more about it [here](https://guides.github.com/features/mastering-markdown/).
