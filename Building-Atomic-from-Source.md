@@ -10,7 +10,8 @@
 - [Building on macOS](#macos)
 - [Building on Linux](#linux)  
 - [Optional Build Flags](#atomic-editor-build-flags-advanced)  <sup>Advanced</sup>
-- Debugging Atomic with an IDE such as Visual Studio, XCode, or QtCreator, please see [this article](How-to-set-up-a-Debug-Development-Build)   <sup>Advanced</sup>
+
+> If you are working on Atomic itself or need to debug an Atomic project with an IDE such as Visual Studio, XCode, QtCreator, please see [this article](How-to-set-up-a-Debug-Development-Build)  <sup>Advanced</sup>
 
 ---
 
