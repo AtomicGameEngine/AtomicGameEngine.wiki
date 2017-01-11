@@ -1,4 +1,4 @@
-![](images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/header.png)
+![](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/header.png)
 
 **Introduction**
 
@@ -8,7 +8,7 @@ If you are having any issues, please visit Atomic's dedicated [Linux community s
 
 **1) Installing Mono & MonoDevelop (Optional for C# Support)**
 
-<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/monoDevelopLogo.png" height="50" hspace="10" vspace="3">If you need C# support, Mono and MonoDevelop must be installed before building the engine as this process also generates the managed AtomicNET assemblies and native runtime.  These instructions are for Debian-based distributions.  *You can skip to step 2 if you are only interested in C++/JS/TS development or want to install Mono at a later time.*
+<img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="50" hspace="10" vspace="3">If you need C# support, Mono and MonoDevelop must be installed before building the engine as this process also generates the managed AtomicNET assemblies and native runtime.  These instructions are for Debian-based distributions.  *You can skip to step 2 if you are only interested in C++/JS/TS development or want to install Mono at a later time.*
 
 Start by adding the Mono Project GPG signing key and the package repository to your system:
 
@@ -35,10 +35,8 @@ After this, you can install all the packages you need:
 
 **2) Building the Atomic Editor**
 
-<img align="left" src="images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Once package manager dependencies are installed, building Atomic is a one line command: ```sh Build_AtomicEditor.sh```
-
-Please follow these [instructions](Building-Atomic-from-Source#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder.
-
+<img align="left" src="https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="60" hspace="5" vspace="3">Please follow [ these instructions](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic-from-Source#linux) to build the Atomic Editor and other binaries to the ```/Artifacts/AtomicEditor``` folder.  Once built, the editor can be started from this folder.
+<br/><br/>
 **3) Getting Started with the Atomic Game Engine**
 
 Looking for help getting started? Please see these [help topics](Getting-Started), visit the [Atomic Community site](https://discourse.atomicgameengine.com), or join us in the [Atomic Gitter Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine).
