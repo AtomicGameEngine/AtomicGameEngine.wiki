@@ -8,7 +8,7 @@ If you are having any issues, please visit Atomic's dedicated [Linux community s
 
 **1) Installing Mono & MonoDevelop (Optional for C# Support)**
 
-<img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/atomicGameEngineLogo.png" height="50" hspace="10" vspace="3">If you need C# support, Mono and MonoDevelop must be installed before building the engine as this process also generates the managed AtomicNET assemblies and native runtime.  These instructions are for Debian-based distributions.  *You can skip to step 2 if you are only interested in C++/JS/TS development or want to install Mono at a later time.*
+<img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/detailed-instructions-for-building-on-linux/monoDevelopLogo.png" height="50" hspace="10" vspace="3">If you need C# support, Mono and MonoDevelop must be installed before building the engine as this process also generates the managed AtomicNET assemblies and native runtime.  These instructions are for Debian-based distributions.  *You can skip to step 2 if you are only interested in C++/JS/TS development or want to install Mono at a later time.*
 
 Start by adding the Mono Project GPG signing key and the package repository to your system:
 
