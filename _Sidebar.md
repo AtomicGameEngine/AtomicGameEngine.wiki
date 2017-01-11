@@ -2,11 +2,11 @@
 
 [**Getting Started**](Getting-Started)
 
+[**Full Topic Index**](Atomic-Wiki-Index)
+
 [**Atomic Cookbook**](Atomic-Cookbook)
 
 [**FAQ**](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/FAQ)
-
-[**Full Topic Index**](Atomic-Wiki-Index)
 
 ---
 
