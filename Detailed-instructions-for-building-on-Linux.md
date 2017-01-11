@@ -4,7 +4,7 @@
 
 The Atomic Game Engine can be built on Linux for development in JavaScript/TypeScript, C++, and optionally C#. For JavaScript and TypeScript, the built-in [Monaco](https://github.com/Microsoft/monaco-editor) editor can be used as well as [external editors](Using-TypeScript-with-External-Editors). C# support requires Mono and MonoDevelop to be installed.
 
-If you are having any issues, please visit Atomic's dedicated [Linux community support forum].(https://discourse.atomicgameengine.com/c/atomic-community-support/linux)
+If you are having any issues, please visit Atomic's dedicated [Linux community support forum](https://discourse.atomicgameengine.com/c/atomic-community-support/linux)
 
 **1) Installing Mono & MonoDevelop (Optional for C# Support)**
 
