@@ -1,9 +1,5 @@
 [[images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/header.png]]
 
-### Introduction
-
-**Please note:** Building from source code is intended for users who want to use/test new features or customize the C++ source code.  For most users, we recommend the **binary releases** available for [download](http://atomicgameengine.com/#download-the-atomic-editor) on the official Atomic Game Engine website.
-
 ### Quick and Easy Way:
 
 - [Building on Windows](#windows)
@@ -12,6 +8,8 @@
 - [Optional Build Flags](#atomic-editor-build-flags-advanced)  <sup>Advanced</sup>
 
 > If you are working on Atomic itself or need to debug an Atomic project with an IDE such as Visual Studio, XCode, QtCreator, please see [this article](How-to-set-up-a-Debug-Development-Build)  <sup>Advanced</sup>
+
+> **Please note:** Building from source code is intended for users who want to use/test new features or customize the C++ source code.  For most users, we recommend the **binary releases** available for [download](http://atomicgameengine.com/#download-the-atomic-editor) on the official Atomic Game Engine website.
 
 ---
 
