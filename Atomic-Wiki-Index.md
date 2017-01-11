@@ -12,7 +12,7 @@ If you're a new Atomic user, we recommend looking at the [Getting Started](https
 
 | Title                                      | Description    |
 | ------------------------------------------ | -------------- |
-| [Building the Atomic Editor:<br/> The Quick and Easy Way](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic---The-Quick-and-Easy-Way)| Quick and easy instructions on building the Atomic Editor from source, anyone can do it! |
+| [Building the Atomic Editor:<br/> The Quick and Easy Way](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-Atomic-from-Source)| Quick and easy instructions on building the Atomic Editor from source, anyone can do it! |
 | [Detailed Instructions on<br/>building on Linux with C#](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux) | Detailed instructions on how to build the engine from source, bundled with MonoDevelop for C#, in a Linux environment |
 | [Developing with VS2015](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-Visual-Studio-2015) | How to setup a development environment for native C++ using Visual Studio 2015
 | [Developing with XCode](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Building-the-Atomic-Editor-using-XCode) | How to setup a development environment for native C++ using XCode |

@@ -27,7 +27,7 @@ Before getting into the nitty-gritty details, take a minute to describe what you
 Time to let it all out! We can't help you much here, other than - keep the language simple and clean, use correct grammar when possible and describe all the little details. 
 
 ####Inserting links
-You can refer to all pages on the world wide web - but if you just want to link to another wiki article here, you can use: "`[insert text](Building-Atomic---The-Quick-and-Easy-Way)`" - and this would be the result: [insert text](Building-Atomic---The-Quick-and-Easy-Way).
+You can refer to all pages on the world wide web - but if you just want to link to another wiki article here, you can use: "`[insert text](Building-Atomic-from-Source)`" - and this would be the result: [insert text](Building-Atomic-from-Source).
 
 To figure out what to write inside the parentheses, check out the omnibar in your browser:
 
