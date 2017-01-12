@@ -1,10 +1,10 @@
 #### C++ Coding Conventions
 
-Atomic was forked from the Urho3D project in Q4 2014 and as such shares coding conventions with some minor variations.  A basic coding convention is important and the list below are primary ingredients in keeping the C++ code hot and spicy :)
+An easy to digest coding convention is important when working with others and the list below are primary ingredients in helping keep Atomic's C++ code hot and spicy :)
 
-> Copyright Notice: This article draws extensively from open source Urho3D project documentation, however it has been modified by the Atomic Community
+> Copyright Notice: This article draws extensively from open source Urho3D project code convention documentation, however it has been modified by the Atomic Community
 
-- **IMPORTANT:** We pull updates from Urho3D master, so any modification to source files in ThirdParty or which is ```// Copyright (c) the Urho3D project```, please mark as described:
+- **IMPORTANT:** Atomic was forked from Urho3D and we continue to pull updates from master, so any modification to source files in ThirdParty or which is ```// Copyright (c) the Urho3D project```, please mark as described:
 
 ```cplusplus
 // ATOMIC BEGIN
