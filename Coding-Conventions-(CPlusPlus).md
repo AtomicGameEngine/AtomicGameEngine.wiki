@@ -11,7 +11,7 @@ Atomic was forked from the Urho3D project in Q4 2014 and as such shares coding c
 // A short comment about the change
 // possibly linking to a GitHub issue
 
-char *variable = "example modification";
+String variable = "example modification";
 
 // ATOMIC END  
 ```
