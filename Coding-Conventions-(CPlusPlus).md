@@ -4,7 +4,7 @@ An easy to digest coding convention is important when working with others and th
 
 > Copyright Notice: This article draws extensively from open source Urho3D project code convention documentation, however it has been modified by the Atomic Community
 
-- **IMPORTANT:** Atomic was forked from Urho3D and we continue to pull updates from master, so any modification to source files in ThirdParty or which is ```// Copyright (c) the Urho3D project```, please mark as described:
+- **IMPORTANT:** Atomic was forked from Urho3D and we continue to pull C++ updates from master, so any modification to source files in ThirdParty or which is ```// Copyright (c) the Urho3D project```, please mark as described:
 
 ```cplusplus
 // ATOMIC BEGIN
