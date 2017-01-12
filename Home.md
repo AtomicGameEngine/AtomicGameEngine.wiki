@@ -7,6 +7,7 @@ Title             | Description                       |
 [**Getting Started**](Getting-Started) | A list of pages geared towards new Atomic users |
 [**Full Topic Index**](Atomic-Wiki-Index) | A categorized list of topics within the Wiki |
 [**Building Atomic from Source**](Building-Atomic-from-Source)| Instructions on building the Atomic from source, anyone can do it! |
+[**Atomic Development**](Atomic-Development) | Information for developers working on the Atomic Game Engine|
 [**Atomic Cookbook**](Atomic-Cookbook) | Recipes for getting things done with Atomic |
 [**How to help make Atomic better**](How-to-help-make-Atomic-better) | Information on contributing code, art, documentation, examples, or anything else |
 [**Atomic FAQ**](FAQ) | Have questions? Check to see if your question has been answered already |
