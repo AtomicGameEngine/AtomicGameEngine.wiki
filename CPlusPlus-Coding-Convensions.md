@@ -1,4 +1,4 @@
-#### Introduction
+#### C++ Coding Conventions
 
 Atomic was forked from the Urho3D project in Q4 2014 and as such shares coding conventions with some minor variations.  A basic coding convention is important and the list below are primary ingredients in keeping the C++ code hot and spicy :)
 
