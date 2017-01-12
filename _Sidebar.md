@@ -2,7 +2,7 @@
 
 [**Getting Started**](Getting-Started)
 
-[**Full Topic Index**](Atomic-Wiki-Index)
+[**Atomic Developers**](Atomic-Developers)
 
 [**Atomic Cookbook**](Atomic-Cookbook)
 
