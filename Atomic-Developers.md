@@ -1,7 +1,7 @@
 
 ##Introduction
 
-Here are some articles for developers working on the Atomic Game Engine.
+Here are some articles for developers working on the Atomic Game Engine.  This is (clearly) a work in progress.
 
 Title             | Description                       |
 ------------------| --------------------------------- |
