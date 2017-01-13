@@ -15,3 +15,4 @@ X | Toggle Local/World axis mode |
 P | Perspective View |
 0 | Orthographic View Toggle (1-6 switches views): 1 - Top, 2 - Bottom, 3 - Left, 4 - Right, 5 - Front, 6 - Back |
 G | Grid Toggle |
+Shift + Left mouse drag | Duplicate Object |
