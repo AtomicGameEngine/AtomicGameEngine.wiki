@@ -25,7 +25,7 @@ Information for working on Atomic in JavaScript and TypeScript
 
 Title             | Description                       |
 ------------------| --------------------------------- |
-**[Editor TypeScript development setup](Atomic-Editor-TypeScript-Development-Setup)** | Setting up a TypeScript environment to work on the Atomic Editor |
+**[Atomic Editor TypeScript dev setup](Atomic-Editor-TypeScript-Development-Setup)** | Setting up a TypeScript environment to work on the Atomic Editor |
 **JavaScript Code Conventions** | To Be Written |
 **TypeScript Code Conventions** | To Be Written |
 
