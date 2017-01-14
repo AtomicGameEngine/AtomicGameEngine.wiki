@@ -1,11 +1,47 @@
 
 ##Introduction
 
-Here are some articles for developers working on the Atomic Game Engine.  This is (clearly) a work in progress.  If something seems missing, please consider adding it.
+Here are some articles for developers working on the Atomic Game Engine itself.  This is (clearly) a work in progress.  If something seems missing, please consider adding it.
+
+### Quick Links
+
+- [All Developers](#all-developers)
+- [JavaScript/TypeScript Developers](#javascripttypescript-developers)
+- [C# Developers](#c-developers)  
+- [C++ Developers](#c-developers-1)
+
+
+#### All Developers
+
+General information relevant to all implementation languages.
 
 Title             | Description                       |
 ------------------| --------------------------------- |
-[**C++ Code Conventions**](Coding-Conventions-(CPlusPlus)) | Coding conventions for C++ developers |
-**C# Code Conventions** | To Be Written |
-**TypeScript Code Conventions** | To Be Written |
+[**Building Atomic from Source**](Building-Atomic-from-Source)| It is easy to build Atomic from source, these are the instructions |
 
+#### JavaScript/TypeScript Developers
+
+Information for working on Atomic in JavaScript and TypeScript
+
+Title             | Description                       |
+------------------| --------------------------------- |
+**JavaScript Code Conventions** | To Be Written |
+
+#### C# Developers
+
+Information for working on Atomic in C#
+
+Title             | Description                       |
+------------------| --------------------------------- |
+**C# Code Conventions** | To Be Written |
+
+#### C++ Developers
+
+Information for working on Atomic in C++ or debugging native code.
+
+Title             | Description                       |
+------------------| --------------------------------- |
+[**Visual Studio Setup**](How-to-set-up-a-Debug-Development-Build)| How to setup Visual Studio for Atomic C++ development |
+[**QtCreator IDE Setup**](How-to-set-up-a-Debug-Development-Build)| How to setup QtCreator for Atomic C++ development on macOS and Linux |
+**XCode IDE Setup**| To Be Written |
+[**C++ Code Conventions**](Coding-Conventions-(CPlusPlus)) | Coding conventions for C++ developers |
