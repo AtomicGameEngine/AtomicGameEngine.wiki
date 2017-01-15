@@ -5,13 +5,13 @@ Here are some articles for developers working on the Atomic Game Engine itself. 
 
 ### Quick Links
 
-- [All Developers](#all-developers)
+- [General Development](#general-development)
 - [JavaScript/TypeScript Developers](#javascripttypescript-developers)
 - [C# Developers](#c-developers)  
 - [C++ Developers](#c-developers-1)
 
 
-#### All Developers
+#### General Development
 
 General information relevant to all implementation languages.
 
