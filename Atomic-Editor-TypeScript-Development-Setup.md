@@ -6,7 +6,7 @@ This is a recipe for setting up a basic TypeScript environment for working on th
 
 ### Download Visual Studio Code
 
-[![Visual Studio Code](images/repo/cookbook/vscode.png)](https://code.visualstudio.com/)
+[![Visual Studio Code](https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/cookbook/vscode.png)](https://code.visualstudio.com/)
 
 ### Setting up for Atomic Editor development
 
