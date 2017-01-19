@@ -43,7 +43,8 @@ Information for working on Atomic in C++ or debugging native code.
 
 Title             | Description                       |
 ------------------| --------------------------------- |
+[**C++ Code Conventions**](Coding-Conventions-(CPlusPlus)) | Coding conventions for C++ developers |
 [**Visual Studio Setup**](How-to-set-up-a-Debug-Development-Build)| How to setup Visual Studio for Atomic C++ development |
 [**QtCreator Setup**](How-to-set-up-a-Debug-Development-Build)| How to setup QtCreator for Atomic C++ development on macOS and Linux |
 **XCode Setup**| To Be Written |
-[**C++ Code Conventions**](Coding-Conventions-(CPlusPlus)) | Coding conventions for C++ developers |
+
