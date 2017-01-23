@@ -6,6 +6,9 @@ Atomic is also a lot of work :)
 ### How to Help
 <img align="right" src="https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/images/repo/atomic/wecandoit.jpg" style="margin-left:20px;"/>
 - Let others know about the Atomic Game Engine!
+ 
+- Leverage Atomic technology in your product and/or help sponsor development, email us at: info@atomicgameengine.com  
+
 - Answer questions and provide feedback in the [Atomic Community Support Forum](https://discourse.atomicgameengine.com/c/atomic-community-support) and [Atomic Chat](https://gitter.im/AtomicGameEngine/AtomicGameEngine)
 
 - Help maintain current and write new [Atomic Wiki](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Contributing-to-the-Wiki) documentation articles
