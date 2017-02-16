@@ -5,8 +5,8 @@
 You can change the settings in the preferences file located at:  
 
 **Windows**: C:\Users\<UserName>\AppData\Roaming\AtomicEditor\Preferences\prefs.json  
-
 **OSX**: ~/Library/Application Support/AtomicEditor/Preferences/prefs.json  
+**Linux**: ~/.local/share/AtomicEditor/Preferences/prefs.json
 
 Default settings:
 
