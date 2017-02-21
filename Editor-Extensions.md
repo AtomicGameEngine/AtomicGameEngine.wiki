@@ -25,7 +25,10 @@ Create a new script file called: ```mymenu.plugin.ts``` under the ```EditorData`
 
 Replace the contents with the following:
 ```typescript
-class MyMenuPlugin extends Atomic.ScriptObject implements Editor.HostExtensions.HostEditorService {
+class MyMenuPlugin extends Atomic.ScriptObject 
+                   implements Editor.HostExtensions.HostEditorService,
+                              Editor.HostExtensions.UIServicesEventListener, 
+                              Editor.HostExtensions.ProjectServicesEventListener {
 
     // Define the name and description of the plugin.
     name = "MyMenuPlugin";
@@ -56,15 +59,7 @@ export default new MyMenuPlugin();
 #### Register with service event listeners
 This is a minimalist plugin.  It activates, but does not do anything.  In order for the plugin to start interacting with the editor, it needs to register itself with various editor subsystems.  In this example, we want to register with the ```ProjectServicesEventListener``` and ```UIServicesEventListener```.
 
-Update the ```class declaration``` to
-
-```typescript
-class MyMenuPlugin extends Atomic.ScriptObject 
-                   implements Editor.HostExtensions.HostEditorService,
-                              Editor.HostExtensions.UIServicesEventListener, 
-                              Editor.HostExtensions.ProjectServicesEventListener {    
-```
-and add the following to the ```initialize``` method:
+Add the following to the ```initialize``` method:
 ```javascript
 this.serviceLocator.uiServices.register(this);
 this.serviceLocator.projectServices.register(this);
@@ -115,4 +110,6 @@ menuItemClicked(refId: string): boolean {
 }
 ```
 
-To run this, you will need to close your project and re-open it for the changes to be recognized.  Click to the ```Developer->MyMenu->Open``` menu item and then you can see the *Clicked* message alert.
+In order for this to be picked up by the editor, you will need to transpile the typescript to javascript.  This can be done by clicking the ```Developer->Plugins->TypeScript->Compile Project``` menu item.
+
+Once it's transpiled, you will need to close your project and re-open it for the changes to be recognized.  Click the ```Developer->Plugins->MyMenu->Open``` menu item and then you can see the *Clicked* message alert.
