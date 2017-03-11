@@ -1,3 +1,4 @@
+**NOTE: THIS IS A WIP!**
 These functions when declared in your code are called by the engine on specific events.
 Note: signatures have to match.
 
@@ -33,3 +34,8 @@ Function| Details
 ### Network Events
 Function| Details
 --- | ---
+
+WIP STUFF:
+
+HandleSceneUpdate(StringHash eventType, VariantMap& eventData)|Handle scene update event. Specific to Scene and scene nodes, not called if scene updates are disabled.
+HandleScenePostUpdate(StringHash eventType, VariantMap& eventData)|Handle scene post-update event. Specific to Scene and scene nodes, not called if scene updates are disabled.
