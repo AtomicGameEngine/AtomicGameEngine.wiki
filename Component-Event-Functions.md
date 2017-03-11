@@ -1,4 +1,5 @@
-These functions when declared in your code are called by the engine at specific events. Note: signatures have to match.
+These functions when declared in your code are called by the engine on specific events.
+Note: signatures have to match.
 
 ### Initialization Events
 Function| Details
