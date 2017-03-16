@@ -17,7 +17,7 @@ Title             | Description                       |
 [Nodes](Node) | Explains what nodes are  |
 [Components](components) | Explains what components are, how to add & modify them |
 [The 3D Gizmo](The-3D-Gizmo) | Describes the three gizmos used in the Atomic Editor |
-[Heightmaps] (heightmaps) | How heightmaps work and how they are imported into the engine |
+[Heightmaps](Heightmaps) | How heightmaps work and how they are imported into the engine |
 [Basic materials](Basic-Materials) | How to add textures to your 3D models |
 [2D Animations with Spriter Pro](2D-Animations-with-Spriter-Pro) | Adding animations to your project via Spriter Pro projects |
 [Basic Scripting in C#](Basic-Scripting-in-CSharp) | Shows how to move a node using C# scripting |
