@@ -1,4 +1,4 @@
-#Blender to Atomic Game Engine Mesh Exporter  
+# Blender to Atomic Game Engine Mesh Exporter  
 io_mesh_atomic v0.6 (forked from io_mesh_urho v0.6)
 
 This is a Blender addon that helps you exporting your meshes, armatures, animations and materials to the Atomic Game Engine :camel:. It has identical function to the io_mesh_urho exporter, except it outputs files by Atomic resource type (.material, .scene, .prefab) instead of .xml and internal names have been changed so both the atomic and urho3d exporters can be installed in blender at the same time. It is an amateur work, done with little knowledge of the Atomic Game Engine, Urho3D and Blender, but I hope it helps.
