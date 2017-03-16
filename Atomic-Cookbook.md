@@ -13,6 +13,8 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 ### Assets
 
 - [Changing how models are imported](Changing-how-models-are-imported)
+- [Blender mesh exporter for Atomic Game Engine](Blender-to-Atomic-Game-Engine-Mesh-Exporter)
+- [GUI Layout cheat sheet](Turbobadger-Layout-Cheat-Sheet)
 
 ## Atomic Game Engine Development
 
