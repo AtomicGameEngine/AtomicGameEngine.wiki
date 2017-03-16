@@ -5,7 +5,7 @@ Back to [Getting Started](Getting-Started)
 # Components
 
 **Components** are attachments to a [node](node). There are many different types of components, and they all have a variety of modifiable values that can be altered within the Atomic Editor or via scripting.<br/>
-You can read more about components on the [Urho3D wiki](https://urho3d.github.io/documentation/1.3/_scene_model.html).
+You can read more about components on the [Urho3D wiki](https://urho3d.github.io/documentation/1.6/_scene_model.html).
 
 Noticeable Components used often are Node, StaticModel and JS/CSComponent.
 
