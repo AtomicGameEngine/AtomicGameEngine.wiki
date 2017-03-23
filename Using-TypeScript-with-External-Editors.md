@@ -31,5 +31,17 @@ Select `TypeScript: tsconfig.json` in the task runners available. Now, you shoul
 
 <img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> If you're on Linux, you may have to install TypeScript using `sudo npm install -g typescript` first.
 
+<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> VSCode has the ability to hide the generated ```.js``` files from the file tree for any corresponding ```.ts``` files.  To do this, you can modify the ```files.exclude``` setting under ```Preferences->Settings```.
+
+An example configuration is:
+```JavaScript
+    "files.exclude": {
+        // exclude .js and .js.map files, when in a TypeScript project.  Also .asset files.
+        "**/*.js": { "when": "$(basename).ts"},
+        "**/*.js.map": true,
+        "**/*.asset": true
+    }
+```
+ 
 Additionally, you can use this [linter](https://marketplace.visualstudio.com/items?itemName=eg2.tslint) to help identify some style and best practice violations in your code.
 
