@@ -70,6 +70,7 @@ You will need to set up the following in order to debug a TypeScript or JavaScri
 ```
 <img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> set sourceMaps to true if using TypeScript and make sure you turn on sourcemaps in the ```tsconfig.json```
 
+## Debugging your project
 - Launch the editor task ( ctrl/cmd+shift+p > Tasks: Run Task) then select the "Debug Atomic Player" task
 - go to debug in vscode and attach (the player will be paused waiting until you attach)
 - now you can pause, set breakpoints, view variables, etc.
