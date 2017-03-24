@@ -11,7 +11,7 @@ You will need to set up the following in order to debug a TypeScript or JavaScri
 - Open a new window in VSCode and load the folder with your project root
 - You will need to modify your ```tasks.json``` file to launch the player as follows, replacing the **command** path with the path to your install of the Atomic Editor.
 
-<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> If you don't already have a ```tasks.json``` in your project, you can create one by typing ```Tasks: Configure Task Runner``` in the Command Palette.
+<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="20"> If you don't already have a ```tasks.json``` in your project, you can create one by typing ```Tasks: Configure Task Runner``` in the Command Palette.
 ```JavaScript
 {
     "version": "0.1.0",
@@ -60,7 +60,7 @@ You will need to set up the following in order to debug a TypeScript or JavaScri
             "address": "localhost",
             "port": 9091,
             "localRoot": "${workspaceRoot}/Resources",
-            "sourceMaps": true,
+            "sourceMaps": false,
             "outDir": "${workspaceRoot}/Resources",
             "stopOnEntry": false,
             "debugLog": true
@@ -68,18 +68,24 @@ You will need to set up the following in order to debug a TypeScript or JavaScri
     ]
 }
 ```
-<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> set sourceMaps to true if using TypeScript and make sure you turn on sourcemaps in the ```tsconfig.json```
+<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="20"> If you are coding in TypeScript and want to debug the original source files instead of the transpiled JavaScript, set ```"sourceMaps": true``` and make sure you turn on sourcemaps in the ```tsconfig.json```: 
+```
+...
+        "inlineSourceMap": false,
+        "sourceMap": true
+...
+```
 
 ## Debugging your project
 - Launch the editor task ( ctrl/cmd+shift+p > Tasks: Run Task) then select the "Debug Atomic Player" task
 - go to debug in vscode and attach (the player will be paused waiting until you attach)
 - now you can pause, set breakpoints, view variables, etc.
 
-<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="25"> You can set up a shortcut to your task list by updating your keyboard shortcuts in VSCode and adding:
+<img src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/warning.png" align="left" width="20"> Set up a shortcut to your task list by updating your keyboard shortcuts in VSCode and adding:
 ```
     {
         "key": "shift+cmd+t",
         "command": "workbench.action.tasks.runTask"
     }
 ```
-Now you can type ```shift+cmd+t``` and a list of all tasks in your ```tasks.json``` will appear for you to select from.
+This allows you to type ```shift+cmd+t``` and a list of all tasks in your ```tasks.json``` will appear for you to select from.
