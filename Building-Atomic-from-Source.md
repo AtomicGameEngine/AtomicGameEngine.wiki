@@ -15,6 +15,7 @@
 
 #### Windows
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
+
 1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and when using VS2015 have CMake on your PATH.
 2) Clone the AtomicGameEngine repository recursively:
 ```
@@ -32,6 +33,7 @@ If you have both VS2015 and VS2017 installed, use the ```--vs2017``` flag to sel
 
 #### macOS
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/macIcon.png" height="40" hspace="8" vspace="0">
+
 1) Install XCode and CMake, making sure CMake is on your path  
 2) Clone the AtomicGameEngine repository recursively:  
 ```
@@ -51,6 +53,7 @@ The following instructions will install the Atomic Game Engine without C# suppor
 To install with C# support, read [this page](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux).
 
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/debianIcon.png" height="40" hspace="9" vspace="0">
+
 1)  Install prerequisite packages:  
 **Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.* 64 bit:** 
  
