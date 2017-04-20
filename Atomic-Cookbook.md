@@ -17,6 +17,10 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 - [Blender mesh exporter for Atomic Game Engine](Blender-to-Atomic-Game-Engine-Mesh-Exporter)
 - [GUI Layout cheat sheet](Turbobadger-Layout-Cheat-Sheet)
 
+### C++ development
+
+- [C++ project using engine as a library](CPP-project-using-engine-as-a-library)
+
 ## Atomic Game Engine Development
 
 These recipes are for working on the Atomic Game Engine itself.
