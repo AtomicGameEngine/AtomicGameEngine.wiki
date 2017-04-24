@@ -21,3 +21,4 @@ Title             | Description                       |
 [Basic materials](Basic-Materials) | How to add textures to your 3D models |
 [2D Animations with Spriter Pro](2D-Animations-with-Spriter-Pro) | Adding animations to your project via Spriter Pro projects |
 [Basic Scripting in C#](Basic-Scripting-in-CSharp) | Shows how to move a node using C# scripting |
+[Example Projects](Example-Projects) | Shows the example projects included in the AtomicEditor |
