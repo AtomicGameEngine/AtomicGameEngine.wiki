@@ -55,13 +55,14 @@ To install with C# support, read [this page](https://github.com/AtomicGameEngine
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/debianIcon.png" height="40" hspace="9" vspace="0">
 
 1)  Install prerequisite packages:  
-**Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.* 64 bit:** 
+**Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.x 64 bit:** 
  
 ```
 sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
 ```  
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/fedoraIcon.png" height="38" hspace="7" vspace="0">
 1)  Install prerequisite packages:  
+
 **Fedora/CentOS 7.2 64 bit:**  
 
 ```
