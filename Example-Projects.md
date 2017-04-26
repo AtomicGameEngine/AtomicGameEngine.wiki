@@ -1,4 +1,3 @@
-# Example Projects
 These are the examples included with the Atomic Game Engine, and listed are the engine features which each example demonstrates.
 
 ---
@@ -26,11 +25,12 @@ These are the examples included with the Atomic Game Engine, and listed are the 
 ---
 
 ## FeatureExamples
-![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/Screenshot.png)
 
 This example showcases and provides example usage of specific Atomic technology features.
 The examples are minimal and strive to use minimal API and concise code and many are ported from upstream Urho3D.
 The examples are also presented in the form of a "multi-example" so they can be easily built and tested.  This also helps catch object lifetime issues, etc.
+
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features1.png)
 
 ### Hello World     [C#, C++]
 This first example, maintaining tradition, prints a "Hello World" message.
@@ -52,6 +52,8 @@ A simple 'HelloWorld' GUI created purely from code.
 * Create a 2D scene with sprite
 * Display the scene using the Renderer subsystem
 * Handle keyboard to move and zoom 2D camera
+
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features2.png)
 
 ### 2D Physics     [C#, C++]
 * Create both static and moving 2D physics objects to a scene
@@ -75,6 +77,8 @@ This sample is designed to help understanding and choosing the right constraint.
 * Display the scene using the Renderer subsystem
 * Handle keyboard to move and zoom 2D camera
 
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features3.png)
+
 ### 3D Static Scene     [C#, C++]
 * Create a 3D scene with static content
 * Display the scene using the Renderer subsystem
@@ -94,6 +98,8 @@ This sample is base on StaticScene
 * Populate a 3D scene with billboard sets and several shadow casting spotlights
 * Parent scene nodes to allow more intuitive creation of groups of objects
 * Examine rendering performance with a somewhat large object and light count
+
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features4.png)
 
 ### 3D Physics     [C#, C++]
 * Create both static and moving physics objects to a scene
@@ -118,6 +124,8 @@ This sample is base on StaticScene
 * Manual control of a bone scene node
 * Implement 1st and 3rd person cameras, using raycasts to avoid the 3rd person camera clipping into scenery
 * Define attributes of a custom component so that it can be saved and loaded
+
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features5.png)
 
 ### 3D Dynamic Geometry     [C#, C++]
 * Clone a Model resource
@@ -146,6 +154,8 @@ Recast/Detour CrowdNavigation
 * Use off-mesh connections to make boxes climbable
 * Use agents to simulate moving obstacles
 
+![FeatureExamples](https://github.com/AtomicGameEngine/AtomicExamples/raw/master/FeatureExamples/features6.png)
+
 ### 3D Water     [C#, C++]
 * Create a large plane to represent a water body for rendering
 * Set up a second camera to render reflections on the water surface
@@ -157,12 +167,12 @@ Recast/Detour CrowdNavigation
 ### 3D Particles     [C++]
 *  Displays a fire particle
 
-### FBX Import   [C#]
-* Imports an FBX model, Roboman.
-
 ### Sound Effects Sample    [C#]
 * Play sound effects and music
 * Control sound and music master volumes
+
+### FBX Import   [C#]
+* Imports an FBX model, Roboman.
 
 ---
 
@@ -330,6 +340,7 @@ Originally written for XNA by Michael Hoffman Ported to the Atomic Game Engine. 
 * Scene
 * 2D Particles
 * Code generated UI
+* Custom events
 
 ---
 
@@ -355,6 +366,7 @@ Originally written for XNA by Michael Hoffman Ported to the Atomic Game Engine. 
 * Sound effects
 * Background music
 * Code generated UI
+* Custom events
 * Mobile Touch controls
 
 ---
@@ -368,6 +380,7 @@ Originally written for XNA by Michael Hoffman Ported to the Atomic Game Engine. 
 * Spriter scml file 
 * Character animation
 * Code generated UI
+* Custom events
 
 ---
 
@@ -378,6 +391,7 @@ Originally written for XNA by Michael Hoffman Ported to the Atomic Game Engine. 
 * Scene
 * FBX model and animations
 * Code generated UI
+* Custom events
 
 ---
 
