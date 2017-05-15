@@ -29,3 +29,6 @@ These recipes are for working on the Atomic Game Engine itself.
 
 - [TypeScript Development Setup](Atomic-Editor-TypeScript-Development-Setup)
 
+### Debugging
+- [Debugging Native Android Apps](Native-Android-Debugging)
+
