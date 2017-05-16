@@ -1,5 +1,7 @@
 ### Android Deployment - Building From the Editor
 
+*IMPORTANT*: Projects which use C++, JavaScript, and TypeScript can be deployed directly from the Atomic Editor.  C# Android projects use the Xamarin mobile stack and must be deployed using Visual Studio, Visual Studio for Mac, or MonoDevelop.
+
 Once the [setup steps](Android-Deployment-Setup) are completed, the project is ready to be deployed from the editor.
 
 ---
