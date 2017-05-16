@@ -1,5 +1,7 @@
 ### Android Deployment – Setup
 
+*IMPORTANT*: Projects which use C++, JavaScript, and TypeScript can be deployed directly from the Atomic Editor.  C# Android projects use the Xamarin mobile stack and must be deployed using Visual Studio, Visual Studio for Mac, or MonoDevelop.
+
 The following steps describe how to setup the development environment for Android deployment.
 
 ---
@@ -35,4 +37,4 @@ _On Mac_: No additional drivers should be required.
 
 ---
 
-#### 5.  Next Up: [Building From the Editor](Building-From-the-Editor)
+#### 5.  Next Up: [Android Deployment with the Editor](Android-Deployment-with-the-Atomic-Editor)
