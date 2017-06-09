@@ -16,7 +16,7 @@
 #### Windows
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/windowsIcon.png" height="40" hspace="8" vspace="0">
 
-1) Make sure to have Visual Studio 2015 or 2017 installed with a C++ compiler and have CMake on your PATH.
+1) Make sure to have Visual Studio 2015 or 2017 installed **with the C++ compiler toolchain** and have CMake on your PATH.
 2) Clone the AtomicGameEngine repository recursively:
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
