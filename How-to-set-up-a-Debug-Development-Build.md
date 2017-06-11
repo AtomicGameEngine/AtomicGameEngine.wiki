@@ -41,7 +41,7 @@ cd C:\Users\User\path_to_repository
 ```
 Now, type in `CMake_VS2015.bat` or `CMake_VS2017.bat` depending on the version of Visual Studio you have. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/cmdCommands.png" vspace="10"> <br/>
-When it's finished, it'll have created a new folder for you in the same location as the root repository folder. From here, open `Atomic.sln` with Visual Studio. <br/>
+When it's finished, it'll have created a new folder for you in the same location as the root repository folder. If this is not the case, see [CMake Issues](CMake-Issues). From here, open `Atomic.sln` with Visual Studio. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/folderLayout.png" vspace="10"> <br/>
 Once the solution is prepared for you, set `AtomicEditor` as the startup project. <br/>
 <img src="images/repo/setting-up-atomic/how-to-set-up-a-debug-development-build/vsStartupProject.png" vspace="10"> <br/>
