@@ -72,7 +72,7 @@ sudo yum install gcc gcc-c++ libgcc cmake ccache nodejs gtk3-devel alsa-lib-deve
 **openSUSE 64 bit:**
 
 ```
-sudo zypper install gcc gcc-c++ libgcc_s1 cmake ccache nodejs6 gtk3-devel alsa-devel libXrandr-devel mesa-libGL-devel glu-devel
+sudo zypper install gcc gcc-c++ libgcc_s1 cmake ccache nodejs6 gtk3-devel alsa-devel libXrandr-devel Mesa-libGL-devel glu-devel
 ```
 
 2) Clone the AtomicGameEngine repository recursively: 
