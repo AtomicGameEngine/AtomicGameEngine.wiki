@@ -52,22 +52,29 @@ git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
 The following instructions will install the Atomic Game Engine without C# support.
 To install with C# support, read [this page](https://github.com/AtomicGameEngine/AtomicGameEngine/wiki/Detailed-instructions-for-building-on-Linux).
 
+1)  Install prerequisite packages: 
+
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/debianIcon.png" height="40" hspace="9" vspace="0">
 
-1)  Install prerequisite packages:  
 **Ubuntu 14.04 LTS 64 bit, Debian Jessie 8.x 64 bit:** 
  
 ```
 sudo apt-get install build-essential cmake nodejs libgtk-3-dev libasound2-dev libxrandr-dev libgl1-mesa-dev libglu1-mesa-dev
 ```  
 <img align="left" src="https://raw.githubusercontent.com/wiki/AtomicGameEngine/AtomicGameEngine/images/repo/setting-up-atomic/building-atomic-the-quick-and-easy-way/fedoraIcon.png" height="38" hspace="7" vspace="0">
-1)  Install prerequisite packages:  
 
 **Fedora/CentOS 7.2 64 bit:**  
 
 ```
 sudo yum install gcc gcc-c++ libgcc cmake ccache nodejs gtk3-devel alsa-lib-devel libXrandr-devel mesa-libGL-devel mesa-libGLU-devel  
 ```
+
+**openSUSE 64 bit:**
+
+```
+sudo zypper install gcc gcc-c++ libgcc_s1 cmake ccache nodejs6 gtk3-devel alsa-devel libXrandr-devel mesa-libGL-devel glu-devel
+```
+
 2) Clone the AtomicGameEngine repository recursively: 
 ```
 git clone --recursive https://github.com/AtomicGameEngine/AtomicGameEngine
