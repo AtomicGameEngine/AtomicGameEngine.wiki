@@ -95,8 +95,8 @@ The following build flags are supported by the ```Build_AtomicEditor(.sh/.bat)``
 | `--with-android`   | Build with Android platform support                     |
 | `--with-ios`       | Build with iOS platform support                         | 
 | `--with-web`       | Build with WebGL platform support                         |
-| `--opengl`         | Enable OpenGL renderer (if on Windows)                  |
-| `--d3d11`          | Enable DirectX 11 renderer (if on Windows)              |
+| `--opengl`         | Enable OpenGL renderer (if on Windows, D3D11 is default)                  |
+| `--d3d9`           | Enable Direct3D 9 renderer (if on Windows, D3D11 is default)              |
 | `--debug`          | Build debug version of the editor and associated platform runtimes |
 | `--noclean`        | Do not clean before building, useful during development |
 | `--nonet`          | Build without AtomicNET C# scripting support            |
