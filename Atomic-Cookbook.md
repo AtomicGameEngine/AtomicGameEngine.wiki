@@ -33,6 +33,8 @@ Here, you'll find a list of recipes for getting things done with Atomic. This in
 
 These recipes are for working on the Atomic Game Engine itself.
 
+- [Git instructions for merging Urho Project and ThirdParty updates](Merging-Urho-and-ThirdParty-Updates)
+
 ### Atomic Editor
 
 - [TypeScript Development Setup](Atomic-Editor-TypeScript-Development-Setup)
