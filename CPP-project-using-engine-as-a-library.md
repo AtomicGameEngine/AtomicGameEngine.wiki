@@ -28,3 +28,7 @@ target_link_libraries (MyGame Atomic)
 Note that disabling editor, javascript or .NET bindings are not required. You leave them enabled and use these features.
 
 You may experience issues with Editor in such builds as this is not a supported configuration. Please use `Build_AtomicEditor.sh` or `Build_AtomicEditor.bat` for supported editor builds.
+
+# Links
+https://github.com/rokups/AtomicAsLibraryExample - Example on how to use Atomic as a Library
+https://github.com/rokups/ShaderSketch - Minimal application that uses Atomic as a Library
