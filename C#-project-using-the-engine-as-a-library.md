@@ -1,8 +1,3 @@
-# WIP
-# WIP
-# WIP
-# WIP
-
 A NuGet Package is in the works, while it doesn't arrive, here is how you can use Atomic as a library in C#:
 
 **NOTE: Make sure you're building for the same architecture explicitly. AnyCPU won't work without some code intelligence (more details below).**
