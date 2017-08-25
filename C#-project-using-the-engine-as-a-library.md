@@ -38,7 +38,8 @@ Visual Studio 2017 is used for this example.
   - ![17-08-25-38](https://user-images.githubusercontent.com/8399299/29719329-fd2b5998-898b-11e7-9a96-b1954e967569.png)
   - Copy the folders "CoreData" and "PlayerData" from the Resources folder on the root of your local Atomic repository to the directory configured as --resourcePrefix, and create an empty "Cache" folder in the directory passed in --project, here's an example:
     - ![17-08-25-40](https://user-images.githubusercontent.com/8399299/29719537-e9e687da-898c-11e7-92e1-47e86b4ae5d4.png)
-**You should now be able to run this simple project:**
+
+**You should now be able to run this simple code:**
 ```C#
 using AtomicEngine;
 
