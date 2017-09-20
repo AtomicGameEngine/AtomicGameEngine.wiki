@@ -241,7 +241,7 @@ The things that stood out (in no particular order):
 ### C# scripting / binding
 
 - c# is a must for me
--  real showstopper to me is C#
+-  real showstopper to me is [the lack of] C#
 - While its awesome that there's support for so many scripting languages, I think the big one everyone looks for these days is C#
 - me personally I'd just stick to C# because in the long static typing is better for bigger projects imho
 - C# For tools sure, for entire engine - nope. 
