@@ -1,6 +1,38 @@
 ## AGE Future Direction
 
-### Summary
+### General philosophy
+* Continue existing codebase, streamlining and in particular removing feature areas that cannot be maintained
+* Core is existing Urho based engine, editor, and C# scripting support on desktop platforms
+* Outside of core, any requested/desired feature or additional focus area must have a committed maintainer to be considered
+
+### Focus areas and ownership
+|Focus area | Responsible person(s) | Note |
+|-----------|------------------|---|
+|Core|||
+|Android CP|CTrauma?||
+|iOS CP|||
+|Web CP||Would depend on retaining JS scripting support, and a maintainer|
+|C# scripting support|mattbenic, Alan-FGR ||
+|JS scripting support||To be removed once editor is ported to C#, unless a maintainer is found|
+|Editor||To be ported to C#, possibly by mattbenic's team & Alan-FGR|
+|UI Library||Might change when editor is ported, or when someone else picks up and owns it|
+|Asset Pipeline||Some maintenance already happening in mattbenic's team, need longer term non-sucky plan|
+|Modern Renderer (bgfx)||Medium to long term goal, possibly mattbenic's team unless someone else picks it up sooner|
+|Build System & CI|CTrauma|Simplify/streamline build tech and process. Speed up builds|
+|Unit Testing|CTrauma|Once Build System & CI are completed|
+|Examples||Alan-FGR interested in maintaining once API holes are plugged. What about JS examples?|
+|Issues|mattbenic||
+|Forums|mattbenic|Suggest retiring forums and returning to Q&A format|
+|Website||Simplify to static github page, unless maintainer is found for more complex page|
+|Twitter, FB|mattbenic|Likely minimal interaction, just occasional feature/addition announcements|
+|Repo management|mattbenic|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
+
+
+
+
+
+
+### Early discussion summary
 
 After reading through all the chat logs over the past week I was able to slap this document together. I really didn't think about how to divide it up as much because I wanted to get it out to the community as fast as possible. Hopefully I didn't take too much out of context, it was a lot to digest in a short amount of time. Hopefully my personal bias didn't seep in anywhere, tried to be objective as much as possible which is probably why this document is as long as it it.
 
