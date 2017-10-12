@@ -5,6 +5,12 @@
 * Core is existing Urho based engine, editor, and C# scripting support on desktop platforms
 * Outside of core, any requested/desired feature or additional focus area must have a committed maintainer to be considered
 
+### General Management
+* To be managed by a project committee
+* Initial committee to be formed of @CTrauma @Alan-FGR @JimMarlowe @boberfly @shaddockh @darrylryan @rokups @mattbenic
+* All committee to have admin access all resources to ensure rapid response and no-one dying with the only set of keys.
+
+
 ### Focus areas and ownership
 |Focus area | Responsible person(s) | Note |
 |-----------|------------------|---|
@@ -17,15 +23,15 @@
 |Editor||To be ported to C#, possibly by mattbenic's team & Alan-FGR|
 |UI Library||Might change when editor is ported, or when someone else picks up and owns it|
 |Asset Pipeline||Some maintenance already happening in mattbenic's team, need longer term non-sucky plan|
-|Modern Renderer (bgfx)||Medium to long term goal, possibly mattbenic's team unless someone else picks it up sooner|
+|Modern Renderer (bgfx)|jamesmintram?|Medium to long term goal, possibly mattbenic's team unless someone else picks it up sooner|
 |Build System & CI|CTrauma|Simplify/streamline build tech and process. Speed up builds|
 |Unit Testing|CTrauma|Once Build System & CI are completed|
 |Examples||Alan-FGR interested in maintaining once API holes are plugged. What about JS examples?|
 |Issues|mattbenic||
-|Forums|mattbenic|Suggest retiring forums and returning to Q&A format|
+|Forums|maintained by committee team|maintained as a team|
 |Website||Simplify to static github page, unless maintainer is found for more complex page|
-|Twitter, FB|mattbenic|Likely minimal interaction, just occasional feature/addition announcements|
-|Repo management|mattbenic|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
+|Twitter, FB|maintained by committee team|Likely minimal interaction, just occasional feature/addition announcements|
+|Repo management|mattbenic/ctrauma/jimmarlowe?|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
 
 
 
