@@ -15,7 +15,7 @@
 ### Focus areas and ownership
 |Focus area | Responsible person(s) | Note |
 |-----------|------------------|---|
-|Core|||
+|Core|managed by a project committee|Most of the changes to CPP core to be backported from Urho (by Rokups?) |
 |Android CP|CTrauma?||
 |iOS CP|||
 |Web CP||Would depend on retaining JS scripting support, and a maintainer|
