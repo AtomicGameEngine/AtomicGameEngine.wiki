@@ -30,7 +30,7 @@
 |Examples|Alan-FGR|Alan-FGR interested in maintaining once API holes are plugged. What about JS examples?|
 |Issues|mattbenic||
 |Forums|maintained by committee team|maintained as a team|
-|Website||Simplify to static github page, unless maintainer is found for more complex page|
+|Website|darrylryan||
 |Twitter, FB|maintained by committee team|Likely minimal interaction, just occasional feature/addition announcements|
 |Repo management|mattbenic/ctrauma/jimmarlowe?|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
 
