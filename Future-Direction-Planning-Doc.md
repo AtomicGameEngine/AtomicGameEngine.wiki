@@ -2,7 +2,7 @@
 
 ### General Management
 * To be managed by a project committee
-* Initial committee to be formed of @CTrauma @Alan-FGR @JimMarlowe @boberfly @shaddockh @darrylryan @rokups @mattbenic
+* Initial committee to be formed of @CTrauma @Alan-FGR @JimMarlowe @boberfly @shaddockh @darrylryan @rokups @mattbenic @benwolf
 * All committee to have admin access all resources to ensure rapid response and no-one dying with the only set of keys.
 
 
