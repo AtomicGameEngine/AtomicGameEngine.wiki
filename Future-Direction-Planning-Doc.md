@@ -1,14 +1,15 @@
 ## AGE Future Direction
 
-### General philosophy
-* Continue existing codebase, streamlining and in particular removing feature areas that cannot be maintained
-* Core is existing Urho based engine, editor, and C# scripting support on desktop platforms
-* Outside of core, any requested/desired feature or additional focus area must have a committed maintainer to be considered
-
 ### General Management
 * To be managed by a project committee
 * Initial committee to be formed of @CTrauma @Alan-FGR @JimMarlowe @boberfly @shaddockh @darrylryan @rokups @mattbenic
 * All committee to have admin access all resources to ensure rapid response and no-one dying with the only set of keys.
+
+
+### General philosophy
+* Continue existing codebase, streamlining and in particular removing feature areas that cannot be maintained
+* Core is existing Urho based engine, editor, and C# scripting support on desktop platforms
+* Outside of core, any requested/desired feature or additional focus area must have a committed maintainer to be considered
 
 
 ### Focus areas and ownership
