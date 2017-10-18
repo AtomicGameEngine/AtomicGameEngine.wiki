@@ -19,23 +19,24 @@
 |Android CP|CTrauma?||
 |iOS CP||This can be left to rot and stagnate because Apple is the spawn of all evil. Or someone could volunteer to work on it.|
 |Web CP||Would depend on retaining JS scripting support, and a maintainer|
-|C# scripting support|mattbenic, Alan-FGR ||
-|JS scripting support|RIP|To be removed once editor is ported to C#, unless a maintainer is found|
+|C# scripting support|mattbenicᶜ, Alan-FGR ||
+|JS scripting support||To be removed once editor is ported to C#, unless a maintainer is found|
 |Editor|mattbenic/Alan-FGR|To be ported to C#, possibly by mattbenic's team & Alan-FGR|
 |UI Library|Rokups?|Might change when editor is ported, or when someone else picks up and owns it|
 |Asset Pipeline||Some maintenance already happening in mattbenic's team, need longer term non-sucky plan - e.g. take Nem0's importer from Lumix|
-|Modern Renderer (bgfx)||Medium to long term goal, possibly mattbenic's team unless someone else picks it up sooner|
+|Modern Renderer (bgfx)|boberflyʷ/rokupsᶜ|Medium to long term goal, possibly mattbenic's team unless someone else picks it up sooner|
 |Build System & CI|CTrauma|Simplify/streamline build tech and process. Speed up builds|
 |Unit Testing|CTrauma|Once Build System & CI are completed|
 |Examples|Alan-FGR|Alan-FGR interested in maintaining once API holes are plugged. What about JS examples?|
-|Issues|mattbenic||
+|Issues|mattbenicʷ/Alan-FGRʷ||
 |Forums|maintained by committee team|maintained as a team|
-|Website|darrylryan||
+|Website|darrylryanʷ||
 |Twitter, FB|maintained by committee team|Likely minimal interaction, just occasional feature/addition announcements|
-|Repo management|mattbenic/ctrauma/jimmarlowe?|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
+|Repo management|mattbenicᶜ/ctraumaᶜ|With _heavy_ contributor support. Owners of particular areas to review others' PRs in those areas|
 
-
-
+ᶜ = confirmed
+ʷ = working on it
+ᵃᵇᵈᵉᶠᵍʰʲᵏˡᵐⁿᵒᵖʳˢᵗᵘᵛˣʸᶻ
 
 
 
