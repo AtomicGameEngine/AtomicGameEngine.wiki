@@ -18,7 +18,7 @@
 |Core|managed by a project committee|Most of the changes to CPP core to be backported from Urho (by Rokups?) |
 |Android CP|CTrauma?||
 |iOS CP||This can be left to rot and stagnate because Apple is the spawn of all evil. Or someone could volunteer to work on it.|
-|Web CP||Would depend on retaining JS scripting support, and a maintainer|
+|Web CP||Would depend a build system maintainer|
 |C# scripting support|mattbenicᶜ, Alan-FGR ||
 |JS scripting support||To be removed once editor is ported to C#, unless a maintainer is found|
 |Editor|mattbenic/Alan-FGR|To be ported to C#, possibly by mattbenic's team & Alan-FGR|
